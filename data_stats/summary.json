@@ -1,0 +1,13 @@
+{
+  "source_lines_read": 701528,
+  "filtered_records": 12516,
+  "users": 2328,
+  "items": 3492,
+  "train_records": 10188,
+  "train_pool_items": 3275,
+  "test_users": 2328,
+  "validation_users": 426,
+  "final_test_users": 995,
+  "excluded_users": 907,
+  "train_density": 0.001336271346501928
+}

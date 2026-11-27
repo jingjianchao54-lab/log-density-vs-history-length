@@ -1,0 +1,13 @@
+{
+  "source_notebook": "04_REPRODUCIBILITY/reproducibility_notebook.ipynb.ipynb",
+  "source_sha256": "a913128acf9b3bbcfeee2a67b8babc4a7b2707a5e1c2e41eadffdd9e434bb48c",
+  "generated_pipeline": "src/canonical_v2_pipeline.py",
+  "generated_sha256": "b173f75922f8e9147bcbfbe025060baf40131ee264ef00600b951c24f45352a8",
+  "transformation_scope": [
+    "removed interactive-cloud setup commands",
+    "replaced fixed storage with environment/config paths",
+    "added online/local data adapter",
+    "parameterised model identifier or local path",
+    "preserved canonical experiment cells and order"
+  ]
+}

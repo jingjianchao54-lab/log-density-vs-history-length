@@ -1,0 +1,63 @@
+{
+  "BPR-MF": {
+    "config": {
+      "embedding_dim": 64,
+      "lr": 0.002,
+      "reg": 0.0001,
+      "epochs": 80
+    },
+    "avg_validation_ndcg10": 0.11494140103073527,
+    "on_grid_edge": [],
+    "stop_reason": "off grid edge in first extension"
+  },
+  "LightGCN": {
+    "config": {
+      "embedding_dim": 64,
+      "lr": 0.002,
+      "reg": 0.1,
+      "epochs": 80
+    },
+    "avg_validation_ndcg10": 0.18334461070786148,
+    "on_grid_edge": [],
+    "stop_reason": "reg: two consecutive non-improving steps"
+  },
+  "EASE^R": {
+    "config": {
+      "lam": 0.2
+    },
+    "avg_validation_ndcg10": 0.13316329315347836,
+    "on_grid_edge": [],
+    "stop_reason": "off grid edge in first extension"
+  },
+  "GF-CF": {
+    "config": {
+      "rank": 1024,
+      "alpha": 0.1
+    },
+    "avg_validation_ndcg10": 0.14837009219003283,
+    "on_grid_edge": [],
+    "stop_reason": "rank extended to 1024; last-step gain=0.0220"
+  },
+  "MultVAE": {
+    "config": {
+      "latent_dim": 128,
+      "beta": 2.0,
+      "lr": 0.001,
+      "epochs": 80,
+      "hidden_dim": 600
+    },
+    "avg_validation_ndcg10": 0.15956254231771058,
+    "on_grid_edge": [],
+    "stop_reason": "step1 beta=2.0@latent128, step2 latent=256 gain=-0.0074"
+  },
+  "Turbo-CF": {
+    "config": {
+      "alpha": 0.7,
+      "s": 0.2,
+      "filter": 1
+    },
+    "avg_validation_ndcg10": 0.0992295207063237,
+    "on_grid_edge": [],
+    "stop_reason": "alpha=0.8 gain<0.002, keep 0.7"
+  }
+}

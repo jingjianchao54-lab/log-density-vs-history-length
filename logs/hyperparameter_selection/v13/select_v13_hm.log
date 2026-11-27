@@ -1,0 +1,277 @@
+Batches:   0%|          | 0/58 [00:00<?, ?it/s]Batches:   2%|▏         | 1/58 [00:00<00:14,  3.82it/s]Batches:   7%|▋         | 4/58 [00:00<00:04, 12.33it/s]Batches:  12%|█▏        | 7/58 [00:00<00:02, 17.60it/s]Batches:  19%|█▉        | 11/58 [00:00<00:01, 23.56it/s]Batches:  29%|██▉       | 17/58 [00:00<00:01, 33.52it/s]Batches:  45%|████▍     | 26/58 [00:00<00:00, 48.85it/s]Batches:  64%|██████▍   | 37/58 [00:00<00:00, 66.30it/s]Batches:  90%|████████▉ | 52/58 [00:01<00:00, 89.55it/s]Batches: 100%|██████████| 58/58 [00:01<00:00, 54.71it/s]
+Batches:   0%|          | 0/58 [00:00<?, ?it/s]Batches:   7%|▋         | 4/58 [00:00<00:01, 30.86it/s]Batches:  14%|█▍        | 8/58 [00:00<00:01, 32.21it/s]Batches:  22%|██▏       | 13/58 [00:00<00:01, 39.32it/s]Batches:  34%|███▍      | 20/58 [00:00<00:00, 50.12it/s]Batches:  52%|█████▏    | 30/58 [00:00<00:00, 65.98it/s]Batches:  71%|███████   | 41/58 [00:00<00:00, 80.08it/s]Batches:  98%|█████████▊| 57/58 [00:00<00:00, 105.29it/s]Batches: 100%|██████████| 58/58 [00:00<00:00, 76.14it/s] 
+Batches:   0%|          | 0/58 [00:00<?, ?it/s]Batches:   7%|▋         | 4/58 [00:00<00:01, 30.14it/s]Batches:  16%|█▌        | 9/58 [00:00<00:01, 36.97it/s]Batches:  29%|██▉       | 17/58 [00:00<00:00, 52.99it/s]Batches:  50%|█████     | 29/58 [00:00<00:00, 75.31it/s]Batches:  79%|███████▉  | 46/58 [00:00<00:00, 105.70it/s]Batches: 100%|██████████| 58/58 [00:00<00:00, 93.52it/s] 
+Batches:   0%|          | 0/58 [00:00<?, ?it/s]Batches:   7%|▋         | 4/58 [00:00<00:01, 32.04it/s]Batches:  17%|█▋        | 10/58 [00:00<00:01, 44.05it/s]Batches:  33%|███▎      | 19/58 [00:00<00:00, 60.99it/s]Batches:  50%|█████     | 29/58 [00:00<00:00, 45.87it/s]Batches:  83%|████████▎ | 48/58 [00:00<00:00, 80.04it/s]Batches: 100%|██████████| 58/58 [00:00<00:00, 75.38it/s]
+Batches:   0%|          | 0/58 [00:00<?, ?it/s]Batches:   7%|▋         | 4/58 [00:00<00:01, 35.50it/s]Batches:  19%|█▉        | 11/58 [00:00<00:00, 53.80it/s]Batches:  38%|███▊      | 22/58 [00:00<00:00, 76.99it/s]Batches:  69%|██████▉   | 40/58 [00:00<00:00, 115.52it/s]Batches: 100%|██████████| 58/58 [00:00<00:00, 116.09it/s]
+Batches:   0%|          | 0/130 [00:00<?, ?it/s]Batches:   3%|▎         | 4/130 [00:00<00:03, 33.32it/s]Batches:   7%|▋         | 9/130 [00:00<00:03, 38.99it/s]Batches:  12%|█▏        | 15/130 [00:00<00:02, 45.95it/s]Batches:  17%|█▋        | 22/130 [00:00<00:01, 54.23it/s]Batches:  23%|██▎       | 30/130 [00:00<00:01, 61.99it/s]Batches:  30%|███       | 39/130 [00:00<00:01, 69.69it/s]Batches:  38%|███▊      | 50/130 [00:00<00:00, 80.31it/s]Batches:  48%|████▊     | 62/130 [00:00<00:00, 90.18it/s]Batches:  58%|█████▊    | 75/130 [00:00<00:00, 100.72it/s]Batches:  69%|██████▉   | 90/130 [00:01<00:00, 114.59it/s]Batches:  82%|████████▏ | 107/130 [00:01<00:00, 129.88it/s]Batches:  96%|█████████▌| 125/130 [00:01<00:00, 144.05it/s]Batches: 100%|██████████| 130/130 [00:01<00:00, 99.14it/s] 
+Batches:   0%|          | 0/120 [00:00<?, ?it/s]Batches:   3%|▎         | 4/120 [00:00<00:03, 31.62it/s]Batches:   8%|▊         | 9/120 [00:00<00:02, 38.65it/s]Batches:  12%|█▎        | 15/120 [00:00<00:02, 46.72it/s]Batches:  18%|█▊        | 22/120 [00:00<00:01, 53.53it/s]Batches:  25%|██▌       | 30/120 [00:00<00:01, 61.04it/s]Batches:  33%|███▎      | 40/120 [00:00<00:01, 71.17it/s]Batches:  42%|████▎     | 51/120 [00:00<00:00, 82.22it/s]Batches:  52%|█████▎    | 63/120 [00:00<00:00, 91.58it/s]Batches:  63%|██████▎   | 76/120 [00:00<00:00, 102.68it/s]Batches:  76%|███████▌  | 91/120 [00:01<00:00, 114.60it/s]Batches:  89%|████████▉ | 107/120 [00:01<00:00, 126.87it/s]Batches: 100%|██████████| 120/120 [00:01<00:00, 94.63it/s] 
+Batches:   0%|          | 0/73 [00:00<?, ?it/s]Batches:   5%|▌         | 4/73 [00:00<00:01, 35.49it/s]Batches:  14%|█▎        | 10/73 [00:00<00:01, 48.06it/s]Batches:  23%|██▎       | 17/73 [00:00<00:00, 57.41it/s]Batches:  37%|███▋      | 27/73 [00:00<00:00, 72.04it/s]Batches:  53%|█████▎    | 39/73 [00:00<00:00, 87.44it/s]Batches:  74%|███████▍  | 54/73 [00:00<00:00, 107.94it/s]Batches:  99%|█████████▊| 72/73 [00:00<00:00, 128.68it/s]Batches: 100%|██████████| 73/73 [00:00<00:00, 98.79it/s] 
+Batches:   0%|          | 0/56 [00:00<?, ?it/s]Batches:   7%|▋         | 4/56 [00:00<00:01, 37.73it/s]Batches:  20%|█▉        | 11/56 [00:00<00:00, 53.90it/s]Batches:  36%|███▌      | 20/56 [00:00<00:00, 67.09it/s]Batches:  57%|█████▋    | 32/56 [00:00<00:00, 85.68it/s]Batches:  82%|████████▏ | 46/56 [00:00<00:00, 104.21it/s]Batches: 100%|██████████| 56/56 [00:00<00:00, 95.90it/s] 
+Batches:   0%|          | 0/46 [00:00<?, ?it/s]Batches:   9%|▊         | 4/46 [00:00<00:01, 39.59it/s]Batches:  24%|██▍       | 11/46 [00:00<00:00, 55.80it/s]Batches:  46%|████▌     | 21/46 [00:00<00:00, 73.43it/s]Batches:  78%|███████▊  | 36/46 [00:00<00:00, 100.53it/s]Batches: 100%|██████████| 46/46 [00:00<00:00, 96.72it/s] 
+category=Handmade_Products train_users=2903 pool_items=3659 validation=425
+BPR-MF [paper] {'embedding_dim': 256, 'epochs': 80, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1324 r100=0.2274 r70=0.2120 r50=0.0979 r30=0.0665 r10=0.0579 (5s)
+BPR-MF [base] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.001, 'reg': 0.0001} -> avg=0.0896 r100=0.1388 r70=0.1134 r50=0.0720 r30=0.0627 r10=0.0610 (4s)
+BPR-MF [base] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.002, 'reg': 0.0001} -> avg=0.1060 r100=0.1723 r70=0.1469 r50=0.0837 r30=0.0691 r10=0.0578 (5s)
+BPR-MF [base] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.005, 'reg': 0.0001} -> avg=0.1060 r100=0.1727 r70=0.1580 r50=0.0723 r30=0.0740 r10=0.0527 (4s)
+BPR-MF [base] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1047 r100=0.1660 r70=0.1564 r50=0.0714 r30=0.0788 r10=0.0509 (5s)
+BPR-MF [base] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.02, 'reg': 0.0001} -> avg=0.0957 r100=0.1561 r70=0.1297 r50=0.0688 r30=0.0766 r10=0.0475 (4s)
+BPR-MF [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.001, 'reg': 0.0001} -> avg=0.1047 r100=0.1690 r70=0.1375 r50=0.0729 r30=0.0772 r10=0.0670 (5s)
+BPR-MF [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.002, 'reg': 0.0001} -> avg=0.1205 r100=0.2028 r70=0.1727 r50=0.0814 r30=0.0770 r10=0.0689 (4s)
+BPR-MF [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.005, 'reg': 0.0001} -> avg=0.1200 r100=0.2022 r70=0.1792 r50=0.0850 r30=0.0663 r10=0.0673 (4s)
+BPR-MF [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1168 r100=0.1984 r70=0.1712 r50=0.0878 r30=0.0604 r10=0.0660 (4s)
+BPR-MF [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.02, 'reg': 0.0001} -> avg=0.1093 r100=0.1836 r70=0.1544 r50=0.0830 r30=0.0603 r10=0.0650 (4s)
+BPR-MF [base] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.001, 'reg': 0.0001} -> avg=0.1096 r100=0.1784 r70=0.1439 r50=0.0822 r30=0.0759 r10=0.0676 (4s)
+BPR-MF [base] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.002, 'reg': 0.0001} -> avg=0.1243 r100=0.2016 r70=0.1759 r50=0.0980 r30=0.0782 r10=0.0680 (4s)
+BPR-MF [base] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.005, 'reg': 0.0001} -> avg=0.1258 r100=0.2092 r70=0.1833 r50=0.0847 r30=0.0768 r10=0.0750 (4s)
+BPR-MF [base] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1270 r100=0.2101 r70=0.1866 r50=0.0872 r30=0.0774 r10=0.0735 (4s)
+BPR-MF [base] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.02, 'reg': 0.0001} -> avg=0.1173 r100=0.2017 r70=0.1642 r50=0.0857 r30=0.0727 r10=0.0623 (4s)
+BPR-MF [new] {'embedding_dim': 128, 'epochs': 200, 'lr': 0.005, 'reg': 0.0001} -> avg=0.1306 r100=0.2174 r70=0.1957 r50=0.0859 r30=0.0766 r10=0.0773 (9s)
+BPR-MF [new] {'embedding_dim': 128, 'epochs': 400, 'lr': 0.005, 'reg': 0.0001} -> avg=0.1336 r100=0.2271 r70=0.2017 r50=0.0905 r30=0.0760 r10=0.0727 (17s)
+BPR-MF [new] {'embedding_dim': 128, 'epochs': 200, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1310 r100=0.2199 r70=0.1980 r50=0.0886 r30=0.0768 r10=0.0718 (9s)
+BPR-MF [new] {'embedding_dim': 128, 'epochs': 400, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1367 r100=0.2368 r70=0.2076 r50=0.0891 r30=0.0775 r10=0.0723 (17s)
+BPR-MF [new] {'embedding_dim': 128, 'epochs': 200, 'lr': 0.02, 'reg': 0.0001} -> avg=0.1297 r100=0.2312 r70=0.1917 r50=0.0875 r30=0.0756 r10=0.0626 (9s)
+BPR-MF [new] {'embedding_dim': 128, 'epochs': 400, 'lr': 0.02, 'reg': 0.0001} -> avg=0.1454 r100=0.2664 r70=0.2275 r50=0.0907 r30=0.0749 r10=0.0674 (17s)
+BPR-MF [new] {'embedding_dim': 256, 'epochs': 80, 'lr': 0.005, 'reg': 0.0001} -> avg=0.1330 r100=0.2373 r70=0.2130 r50=0.0888 r30=0.0669 r10=0.0591 (4s)
+BPR-MF [new] {'embedding_dim': 256, 'epochs': 200, 'lr': 0.005, 'reg': 0.0001} -> avg=0.1359 r100=0.2461 r70=0.2183 r50=0.0907 r30=0.0679 r10=0.0566 (9s)
+BPR-MF [new] {'embedding_dim': 256, 'epochs': 400, 'lr': 0.005, 'reg': 0.0001} -> avg=0.1382 r100=0.2533 r70=0.2225 r50=0.0920 r30=0.0659 r10=0.0573 (18s)
+BPR-MF [new] {'embedding_dim': 256, 'epochs': 200, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1362 r100=0.2457 r70=0.2203 r50=0.0934 r30=0.0659 r10=0.0560 (9s)
+BPR-MF [new] {'embedding_dim': 256, 'epochs': 400, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1414 r100=0.2639 r70=0.2317 r50=0.0934 r30=0.0636 r10=0.0544 (17s)
+BPR-MF [new] {'embedding_dim': 256, 'epochs': 80, 'lr': 0.02, 'reg': 0.0001} -> avg=0.1216 r100=0.2077 r70=0.1879 r50=0.0914 r30=0.0674 r10=0.0533 (4s)
+BPR-MF [new] {'embedding_dim': 256, 'epochs': 200, 'lr': 0.02, 'reg': 0.0001} -> avg=0.1369 r100=0.2505 r70=0.2130 r50=0.0988 r30=0.0678 r10=0.0545 (9s)
+BPR-MF [new] {'embedding_dim': 256, 'epochs': 400, 'lr': 0.02, 'reg': 0.0001} -> avg=0.1485 r100=0.2808 r70=0.2439 r50=0.0931 r30=0.0649 r10=0.0600 (17s)
+BPR-MF [new] {'embedding_dim': 512, 'epochs': 80, 'lr': 0.005, 'reg': 0.0001} -> avg=0.1333 r100=0.2203 r70=0.2123 r50=0.1014 r30=0.0717 r10=0.0609 (4s)
+BPR-MF [new] {'embedding_dim': 512, 'epochs': 200, 'lr': 0.005, 'reg': 0.0001} -> avg=0.1352 r100=0.2296 r70=0.2196 r50=0.0989 r30=0.0696 r10=0.0584 (9s)
+BPR-MF [new] {'embedding_dim': 512, 'epochs': 400, 'lr': 0.005, 'reg': 0.0001} -> avg=0.1389 r100=0.2422 r70=0.2325 r50=0.0945 r30=0.0693 r10=0.0561 (18s)
+BPR-MF [new] {'embedding_dim': 512, 'epochs': 80, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1290 r100=0.2203 r70=0.2033 r50=0.0850 r30=0.0736 r10=0.0626 (4s)
+BPR-MF [new] {'embedding_dim': 512, 'epochs': 200, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1356 r100=0.2339 r70=0.2292 r50=0.0843 r30=0.0701 r10=0.0607 (9s)
+BPR-MF [new] {'embedding_dim': 512, 'epochs': 400, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1508 r100=0.2751 r70=0.2637 r50=0.0855 r30=0.0733 r10=0.0567 (18s)
+BPR-MF [new] {'embedding_dim': 512, 'epochs': 80, 'lr': 0.02, 'reg': 0.0001} -> avg=0.1205 r100=0.1996 r70=0.1911 r50=0.0799 r30=0.0733 r10=0.0587 (4s)
+BPR-MF [new] {'embedding_dim': 512, 'epochs': 200, 'lr': 0.02, 'reg': 0.0001} -> avg=0.1422 r100=0.2461 r70=0.2420 r50=0.0850 r30=0.0766 r10=0.0614 (10s)
+BPR-MF [new] {'embedding_dim': 512, 'epochs': 400, 'lr': 0.02, 'reg': 0.0001} -> avg=0.1448 r100=0.2431 r70=0.2413 r50=0.0996 r30=0.0790 r10=0.0610 (18s)
+BPR-MF [edge_avg_epochs] {'embedding_dim': 512, 'epochs': 800, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1550 r100=0.2891 r70=0.2649 r50=0.0939 r30=0.0680 r10=0.0590 (35s)
+==> BPR-MF: avg-best {'embedding_dim': 512, 'epochs': 800, 'lr': 0.01, 'reg': 0.0001} (0.1550); r100-best {'embedding_dim': 512, 'epochs': 800, 'lr': 0.01, 'reg': 0.0001} (0.2891); r70-best {'embedding_dim': 512, 'epochs': 800, 'lr': 0.01, 'reg': 0.0001} (0.2649); r50-best {'embedding_dim': 512, 'epochs': 80, 'lr': 0.005, 'reg': 0.0001} (0.1014); r30-best {'embedding_dim': 512, 'epochs': 400, 'lr': 0.02, 'reg': 0.0001} (0.0790); r10-best {'embedding_dim': 128, 'epochs': 200, 'lr': 0.005, 'reg': 0.0001} (0.0773)
+BPR-MF [curve_paper] {'embedding_dim': 256, 'epochs': 10, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1104 r100=0.1871 r70=0.1557 r50=0.0846 r30=0.0666 r10=0.0579 (1s)
+BPR-MF [curve_paper] {'embedding_dim': 256, 'epochs': 20, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1224 r100=0.2084 r70=0.1851 r50=0.0927 r30=0.0674 r10=0.0586 (2s)
+BPR-MF [curve_paper] {'embedding_dim': 256, 'epochs': 40, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1275 r100=0.2190 r70=0.2027 r50=0.0924 r30=0.0661 r10=0.0575 (2s)
+BPR-MF [curve_paper] {'embedding_dim': 256, 'epochs': 160, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1344 r100=0.2388 r70=0.2166 r50=0.0945 r30=0.0652 r10=0.0569 (8s)
+BPR-MF [curve_paper] {'embedding_dim': 256, 'epochs': 320, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1394 r100=0.2564 r70=0.2269 r50=0.0941 r30=0.0643 r10=0.0551 (14s)
+BPR-MF [curve_best_avg] {'embedding_dim': 512, 'epochs': 10, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1143 r100=0.1821 r70=0.1671 r50=0.0823 r30=0.0700 r10=0.0697 (1s)
+BPR-MF [curve_best_avg] {'embedding_dim': 512, 'epochs': 20, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1208 r100=0.2006 r70=0.1803 r50=0.0815 r30=0.0746 r10=0.0669 (2s)
+BPR-MF [curve_best_avg] {'embedding_dim': 512, 'epochs': 40, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1237 r100=0.2076 r70=0.1896 r50=0.0824 r30=0.0733 r10=0.0654 (2s)
+BPR-MF [curve_best_avg] {'embedding_dim': 512, 'epochs': 160, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1350 r100=0.2338 r70=0.2243 r50=0.0846 r30=0.0692 r10=0.0630 (8s)
+BPR-MF [curve_best_avg] {'embedding_dim': 512, 'epochs': 320, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1433 r100=0.2551 r70=0.2470 r50=0.0844 r30=0.0751 r10=0.0548 (15s)
+BPR-MF [curve_best_10] {'embedding_dim': 128, 'epochs': 10, 'lr': 0.005, 'reg': 0.0001} -> avg=0.0803 r100=0.1180 r70=0.0877 r50=0.0625 r30=0.0598 r10=0.0734 (1s)
+BPR-MF [curve_best_10] {'embedding_dim': 128, 'epochs': 20, 'lr': 0.005, 'reg': 0.0001} -> avg=0.1103 r100=0.1804 r70=0.1496 r50=0.0721 r30=0.0745 r10=0.0748 (1s)
+BPR-MF [curve_best_10] {'embedding_dim': 128, 'epochs': 40, 'lr': 0.005, 'reg': 0.0001} -> avg=0.1214 r100=0.2022 r70=0.1740 r50=0.0786 r30=0.0805 r10=0.0720 (2s)
+BPR-MF [curve_best_10] {'embedding_dim': 128, 'epochs': 160, 'lr': 0.005, 'reg': 0.0001} -> avg=0.1298 r100=0.2148 r70=0.1940 r50=0.0875 r30=0.0757 r10=0.0772 (7s)
+BPR-MF [curve_best_10] {'embedding_dim': 128, 'epochs': 320, 'lr': 0.005, 'reg': 0.0001} -> avg=0.1321 r100=0.2225 r70=0.1995 r50=0.0899 r30=0.0750 r10=0.0735 (14s)
+/home/aiadmin/jingjianchao/sauir_v5/src/canonical_v2_pipeline.py:881: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)
+  return torch.sparse_coo_tensor(idx,values,(n_users+n_items,n_users+n_items),device=device).coalesce()
+LightGCN [paper] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.002, 'reg': 0.1} -> avg=0.2014 r100=0.3705 r70=0.3611 r50=0.1292 r30=0.0746 r10=0.0713 (8s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.001, 'reg': 1e-05} -> avg=0.1854 r100=0.3428 r70=0.3205 r50=0.1099 r30=0.0801 r10=0.0737 (8s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.001, 'reg': 0.0001} -> avg=0.1854 r100=0.3429 r70=0.3205 r50=0.1099 r30=0.0801 r10=0.0737 (8s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.001, 'reg': 0.001} -> avg=0.1857 r100=0.3428 r70=0.3212 r50=0.1098 r30=0.0809 r10=0.0739 (8s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.001, 'reg': 0.003} -> avg=0.1857 r100=0.3421 r70=0.3215 r50=0.1091 r30=0.0816 r10=0.0740 (8s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.001, 'reg': 0.01} -> avg=0.1872 r100=0.3425 r70=0.3248 r50=0.1093 r30=0.0833 r10=0.0760 (8s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.002, 'reg': 1e-05} -> avg=0.1859 r100=0.3430 r70=0.3266 r50=0.1134 r30=0.0730 r10=0.0733 (8s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.002, 'reg': 0.0001} -> avg=0.1857 r100=0.3430 r70=0.3266 r50=0.1126 r30=0.0730 r10=0.0733 (9s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.002, 'reg': 0.001} -> avg=0.1858 r100=0.3434 r70=0.3261 r50=0.1125 r30=0.0736 r10=0.0734 (8s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.002, 'reg': 0.003} -> avg=0.1861 r100=0.3438 r70=0.3257 r50=0.1128 r30=0.0744 r10=0.0740 (8s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.002, 'reg': 0.01} -> avg=0.1868 r100=0.3435 r70=0.3306 r50=0.1119 r30=0.0714 r10=0.0768 (8s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.005, 'reg': 1e-05} -> avg=0.1772 r100=0.3323 r70=0.3179 r50=0.1035 r30=0.0660 r10=0.0662 (8s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.005, 'reg': 0.0001} -> avg=0.1772 r100=0.3321 r70=0.3181 r50=0.1038 r30=0.0660 r10=0.0662 (8s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.005, 'reg': 0.001} -> avg=0.1768 r100=0.3315 r70=0.3169 r50=0.1030 r30=0.0658 r10=0.0667 (9s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.005, 'reg': 0.003} -> avg=0.1766 r100=0.3337 r70=0.3148 r50=0.1017 r30=0.0653 r10=0.0673 (8s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.005, 'reg': 0.01} -> avg=0.1795 r100=0.3430 r70=0.3201 r50=0.1067 r30=0.0620 r10=0.0658 (8s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.01, 'reg': 1e-05} -> avg=0.1720 r100=0.3283 r70=0.3036 r50=0.0969 r30=0.0637 r10=0.0676 (8s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.01, 'reg': 0.0001} -> avg=0.1720 r100=0.3266 r70=0.3047 r50=0.0979 r30=0.0630 r10=0.0676 (8s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.01, 'reg': 0.001} -> avg=0.1709 r100=0.3213 r70=0.3040 r50=0.0992 r30=0.0649 r10=0.0652 (8s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.01, 'reg': 0.003} -> avg=0.1725 r100=0.3206 r70=0.3106 r50=0.1003 r30=0.0654 r10=0.0658 (9s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.01, 'reg': 0.01} -> avg=0.1788 r100=0.3350 r70=0.3249 r50=0.1025 r30=0.0634 r10=0.0681 (8s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.002, 'reg': 0.03} -> avg=0.1891 r100=0.3484 r70=0.3364 r50=0.1145 r30=0.0744 r10=0.0715 (8s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.002, 'reg': 0.3} -> avg=0.0500 r100=0.0633 r70=0.0522 r50=0.0373 r30=0.0486 r10=0.0484 (8s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.002, 'reg': 1.0} -> avg=0.0512 r100=0.0657 r70=0.0615 r50=0.0418 r30=0.0410 r10=0.0459 (8s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.001, 'reg': 0.03} -> avg=0.1740 r100=0.3250 r70=0.2898 r50=0.1078 r30=0.0830 r10=0.0643 (8s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.001, 'reg': 0.1} -> avg=0.1817 r100=0.3395 r70=0.3093 r50=0.1061 r30=0.0845 r10=0.0692 (9s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.002, 'reg': 0.03} -> avg=0.1756 r100=0.3330 r70=0.3008 r50=0.1069 r30=0.0794 r10=0.0577 (8s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.002, 'reg': 0.1} -> avg=0.1898 r100=0.3571 r70=0.3308 r50=0.1142 r30=0.0829 r10=0.0639 (8s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.005, 'reg': 0.03} -> avg=0.1704 r100=0.3390 r70=0.3027 r50=0.0927 r30=0.0695 r10=0.0480 (8s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.005, 'reg': 0.1} -> avg=0.1886 r100=0.3615 r70=0.3379 r50=0.1124 r30=0.0800 r10=0.0510 (8s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 200, 'lr': 0.001, 'reg': 0.03} -> avg=0.1789 r100=0.3386 r70=0.3089 r50=0.1062 r30=0.0825 r10=0.0583 (20s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 200, 'lr': 0.001, 'reg': 0.1} -> avg=0.1913 r100=0.3605 r70=0.3379 r50=0.1186 r30=0.0794 r10=0.0603 (20s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 200, 'lr': 0.002, 'reg': 0.03} -> avg=0.1740 r100=0.3438 r70=0.3119 r50=0.0919 r30=0.0723 r10=0.0502 (20s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 200, 'lr': 0.002, 'reg': 0.1} -> avg=0.1900 r100=0.3591 r70=0.3445 r50=0.1153 r30=0.0758 r10=0.0553 (20s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 200, 'lr': 0.005, 'reg': 0.03} -> avg=0.1823 r100=0.3549 r70=0.3372 r50=0.0999 r30=0.0720 r10=0.0474 (20s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 200, 'lr': 0.005, 'reg': 0.1} -> avg=0.1949 r100=0.3639 r70=0.3449 r50=0.1357 r30=0.0796 r10=0.0506 (20s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 400, 'lr': 0.001, 'reg': 0.03} -> avg=0.1757 r100=0.3450 r70=0.3113 r50=0.0961 r30=0.0750 r10=0.0511 (40s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 400, 'lr': 0.001, 'reg': 0.1} -> avg=0.1950 r100=0.3696 r70=0.3540 r50=0.1181 r30=0.0771 r10=0.0560 (40s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 400, 'lr': 0.002, 'reg': 0.03} -> avg=0.1786 r100=0.3570 r70=0.3207 r50=0.0956 r30=0.0739 r10=0.0458 (40s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 400, 'lr': 0.002, 'reg': 0.1} -> avg=0.2016 r100=0.3764 r70=0.3680 r50=0.1281 r30=0.0768 r10=0.0589 (40s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 400, 'lr': 0.005, 'reg': 0.03} -> avg=0.1918 r100=0.3682 r70=0.3490 r50=0.1167 r30=0.0785 r10=0.0469 (40s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 400, 'lr': 0.005, 'reg': 0.1} -> avg=0.2115 r100=0.3845 r70=0.3696 r50=0.1574 r30=0.0874 r10=0.0587 (40s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.001, 'reg': 0.03} -> avg=0.1898 r100=0.3439 r70=0.3295 r50=0.1115 r30=0.0856 r10=0.0787 (8s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.001, 'reg': 0.1} -> avg=0.2005 r100=0.3694 r70=0.3536 r50=0.1213 r30=0.0847 r10=0.0736 (8s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.005, 'reg': 0.03} -> avg=0.1877 r100=0.3552 r70=0.3437 r50=0.1070 r30=0.0668 r10=0.0657 (9s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.005, 'reg': 0.1} -> avg=0.2004 r100=0.3708 r70=0.3590 r50=0.1223 r30=0.0773 r10=0.0727 (8s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 200, 'lr': 0.001, 'reg': 0.03} -> avg=0.1913 r100=0.3539 r70=0.3396 r50=0.1163 r30=0.0728 r10=0.0739 (20s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 200, 'lr': 0.001, 'reg': 0.1} -> avg=0.2029 r100=0.3732 r70=0.3659 r50=0.1331 r30=0.0763 r10=0.0662 (20s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 200, 'lr': 0.002, 'reg': 0.03} -> avg=0.1892 r100=0.3597 r70=0.3440 r50=0.1134 r30=0.0654 r10=0.0635 (20s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 200, 'lr': 0.002, 'reg': 0.1} -> avg=0.2025 r100=0.3687 r70=0.3680 r50=0.1370 r30=0.0708 r10=0.0683 (20s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 200, 'lr': 0.005, 'reg': 0.03} -> avg=0.1963 r100=0.3713 r70=0.3519 r50=0.1230 r30=0.0664 r10=0.0687 (20s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 200, 'lr': 0.005, 'reg': 0.1} -> avg=0.2082 r100=0.3737 r70=0.3635 r50=0.1574 r30=0.0733 r10=0.0730 (20s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 400, 'lr': 0.001, 'reg': 0.03} -> avg=0.1930 r100=0.3613 r70=0.3475 r50=0.1162 r30=0.0705 r10=0.0695 (40s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 400, 'lr': 0.001, 'reg': 0.1} -> avg=0.2048 r100=0.3781 r70=0.3705 r50=0.1389 r30=0.0714 r10=0.0649 (25s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 400, 'lr': 0.002, 'reg': 0.03} -> avg=0.1944 r100=0.3658 r70=0.3579 r50=0.1169 r30=0.0648 r10=0.0665 (20s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 400, 'lr': 0.002, 'reg': 0.1} -> avg=0.2079 r100=0.3831 r70=0.3708 r50=0.1484 r30=0.0685 r10=0.0686 (20s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 400, 'lr': 0.005, 'reg': 0.03} -> avg=0.2011 r100=0.3763 r70=0.3560 r50=0.1343 r30=0.0722 r10=0.0667 (20s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 400, 'lr': 0.005, 'reg': 0.1} -> avg=0.2175 r100=0.3833 r70=0.3687 r50=0.1728 r30=0.0931 r10=0.0696 (20s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.001, 'reg': 0.03} -> avg=0.1948 r100=0.3705 r70=0.3407 r50=0.1148 r30=0.0836 r10=0.0645 (5s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.001, 'reg': 0.1} -> avg=0.2060 r100=0.3838 r70=0.3671 r50=0.1237 r30=0.0867 r10=0.0685 (5s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.002, 'reg': 0.03} -> avg=0.1949 r100=0.3751 r70=0.3442 r50=0.1111 r30=0.0805 r10=0.0634 (4s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.002, 'reg': 0.1} -> avg=0.2060 r100=0.3819 r70=0.3742 r50=0.1307 r30=0.0777 r10=0.0652 (5s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.005, 'reg': 0.03} -> avg=0.1965 r100=0.3734 r70=0.3542 r50=0.1126 r30=0.0814 r10=0.0608 (5s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.005, 'reg': 0.1} -> avg=0.2020 r100=0.3768 r70=0.3687 r50=0.1306 r30=0.0715 r10=0.0625 (5s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 200, 'lr': 0.001, 'reg': 0.03} -> avg=0.1964 r100=0.3718 r70=0.3550 r50=0.1135 r30=0.0756 r10=0.0662 (10s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 200, 'lr': 0.001, 'reg': 0.1} -> avg=0.2081 r100=0.3784 r70=0.3842 r50=0.1356 r30=0.0808 r10=0.0617 (10s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 200, 'lr': 0.002, 'reg': 0.03} -> avg=0.2002 r100=0.3743 r70=0.3654 r50=0.1227 r30=0.0768 r10=0.0618 (10s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 200, 'lr': 0.002, 'reg': 0.1} -> avg=0.2106 r100=0.3792 r70=0.3760 r50=0.1483 r30=0.0824 r10=0.0673 (10s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 200, 'lr': 0.005, 'reg': 0.03} -> avg=0.2076 r100=0.3837 r70=0.3726 r50=0.1414 r30=0.0795 r10=0.0607 (10s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 200, 'lr': 0.005, 'reg': 0.1} -> avg=0.2178 r100=0.3814 r70=0.3800 r50=0.1701 r30=0.0942 r10=0.0631 (10s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 400, 'lr': 0.001, 'reg': 0.03} -> avg=0.2012 r100=0.3797 r70=0.3624 r50=0.1164 r30=0.0801 r10=0.0673 (20s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 400, 'lr': 0.001, 'reg': 0.1} -> avg=0.2146 r100=0.3932 r70=0.3863 r50=0.1419 r30=0.0838 r10=0.0679 (25s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 400, 'lr': 0.002, 'reg': 0.03} -> avg=0.2051 r100=0.3774 r70=0.3707 r50=0.1352 r30=0.0795 r10=0.0628 (40s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 400, 'lr': 0.002, 'reg': 0.1} -> avg=0.2193 r100=0.3902 r70=0.3821 r50=0.1642 r30=0.0883 r10=0.0716 (40s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 400, 'lr': 0.005, 'reg': 0.03} -> avg=0.2120 r100=0.3809 r70=0.3687 r50=0.1537 r30=0.0859 r10=0.0711 (40s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 400, 'lr': 0.005, 'reg': 0.1} -> avg=0.2257 r100=0.3927 r70=0.3811 r50=0.1681 r30=0.1091 r10=0.0776 (40s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 80, 'lr': 0.001, 'reg': 0.03} -> avg=0.1853 r100=0.3614 r70=0.3345 r50=0.0968 r30=0.0713 r10=0.0625 (8s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 80, 'lr': 0.001, 'reg': 0.1} -> avg=0.1952 r100=0.3754 r70=0.3527 r50=0.1121 r30=0.0720 r10=0.0639 (8s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 80, 'lr': 0.002, 'reg': 0.03} -> avg=0.1863 r100=0.3675 r70=0.3369 r50=0.1006 r30=0.0681 r10=0.0583 (8s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 80, 'lr': 0.002, 'reg': 0.1} -> avg=0.1987 r100=0.3814 r70=0.3592 r50=0.1281 r30=0.0702 r10=0.0547 (8s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 80, 'lr': 0.005, 'reg': 0.03} -> avg=0.1952 r100=0.3806 r70=0.3598 r50=0.1183 r30=0.0707 r10=0.0467 (8s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 80, 'lr': 0.005, 'reg': 0.1} -> avg=0.2008 r100=0.3788 r70=0.3598 r50=0.1520 r30=0.0738 r10=0.0394 (8s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 200, 'lr': 0.001, 'reg': 0.03} -> avg=0.1903 r100=0.3702 r70=0.3458 r50=0.1080 r30=0.0705 r10=0.0572 (20s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 200, 'lr': 0.001, 'reg': 0.1} -> avg=0.2044 r100=0.3805 r70=0.3664 r50=0.1308 r30=0.0820 r10=0.0624 (20s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 200, 'lr': 0.002, 'reg': 0.03} -> avg=0.1980 r100=0.3755 r70=0.3581 r50=0.1204 r30=0.0758 r10=0.0604 (20s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 200, 'lr': 0.002, 'reg': 0.1} -> avg=0.2067 r100=0.3780 r70=0.3647 r50=0.1466 r30=0.0853 r10=0.0589 (20s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 200, 'lr': 0.005, 'reg': 0.03} -> avg=0.2020 r100=0.3759 r70=0.3641 r50=0.1355 r30=0.0789 r10=0.0557 (20s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 200, 'lr': 0.005, 'reg': 0.1} -> avg=0.2160 r100=0.3875 r70=0.3678 r50=0.1638 r30=0.0993 r10=0.0617 (20s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 400, 'lr': 0.001, 'reg': 0.03} -> avg=0.1984 r100=0.3737 r70=0.3634 r50=0.1205 r30=0.0808 r10=0.0538 (40s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 400, 'lr': 0.001, 'reg': 0.1} -> avg=0.2132 r100=0.3880 r70=0.3764 r50=0.1525 r30=0.0851 r10=0.0641 (40s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 400, 'lr': 0.002, 'reg': 0.03} -> avg=0.2050 r100=0.3794 r70=0.3706 r50=0.1351 r30=0.0804 r10=0.0597 (40s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 400, 'lr': 0.002, 'reg': 0.1} -> avg=0.2188 r100=0.3874 r70=0.3765 r50=0.1800 r30=0.0914 r10=0.0589 (40s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 400, 'lr': 0.005, 'reg': 0.03} -> avg=0.2090 r100=0.3738 r70=0.3693 r50=0.1558 r30=0.0881 r10=0.0582 (40s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 400, 'lr': 0.005, 'reg': 0.1} -> avg=0.2275 r100=0.3813 r70=0.3902 r50=0.1700 r30=0.1200 r10=0.0761 (40s)
+LightGCN [edge_avg_embedding_dim] {'embedding_dim': 512, 'epochs': 400, 'lr': 0.005, 'reg': 0.1} -> avg=0.2247 r100=0.3722 r70=0.3834 r50=0.1734 r30=0.1163 r10=0.0783 (41s)
+LightGCN [edge_avg_epochs] {'embedding_dim': 256, 'epochs': 800, 'lr': 0.005, 'reg': 0.1} -> avg=0.2286 r100=0.3814 r70=0.3747 r50=0.1643 r30=0.1171 r10=0.1053 (80s)
+==> LightGCN: avg-best {'embedding_dim': 256, 'epochs': 800, 'lr': 0.005, 'reg': 0.1} (0.2286); r100-best {'embedding_dim': 128, 'epochs': 400, 'lr': 0.001, 'reg': 0.1} (0.3932); r70-best {'embedding_dim': 256, 'epochs': 400, 'lr': 0.005, 'reg': 0.1} (0.3902); r50-best {'embedding_dim': 256, 'epochs': 400, 'lr': 0.002, 'reg': 0.1} (0.1800); r30-best {'embedding_dim': 256, 'epochs': 400, 'lr': 0.005, 'reg': 0.1} (0.1200); r10-best {'embedding_dim': 256, 'epochs': 800, 'lr': 0.005, 'reg': 0.1} (0.1053)
+LightGCN [curve_paper] {'embedding_dim': 64, 'epochs': 10, 'lr': 0.002, 'reg': 0.1} -> avg=0.1251 r100=0.2130 r70=0.1944 r50=0.0837 r30=0.0754 r10=0.0591 (1s)
+LightGCN [curve_paper] {'embedding_dim': 64, 'epochs': 20, 'lr': 0.002, 'reg': 0.1} -> avg=0.1707 r100=0.3225 r70=0.2776 r50=0.0980 r30=0.0854 r10=0.0697 (2s)
+LightGCN [curve_paper] {'embedding_dim': 64, 'epochs': 40, 'lr': 0.002, 'reg': 0.1} -> avg=0.1987 r100=0.3689 r70=0.3502 r50=0.1170 r30=0.0832 r10=0.0741 (4s)
+LightGCN [curve_paper] {'embedding_dim': 64, 'epochs': 160, 'lr': 0.002, 'reg': 0.1} -> avg=0.2014 r100=0.3686 r70=0.3717 r50=0.1298 r30=0.0720 r10=0.0651 (16s)
+LightGCN [curve_paper] {'embedding_dim': 64, 'epochs': 320, 'lr': 0.002, 'reg': 0.1} -> avg=0.2043 r100=0.3831 r70=0.3640 r50=0.1375 r30=0.0718 r10=0.0651 (33s)
+LightGCN [curve_best_avg] {'embedding_dim': 256, 'epochs': 10, 'lr': 0.005, 'reg': 0.1} -> avg=0.1854 r100=0.3642 r70=0.3313 r50=0.1041 r30=0.0725 r10=0.0547 (2s)
+LightGCN [curve_best_avg] {'embedding_dim': 256, 'epochs': 20, 'lr': 0.005, 'reg': 0.1} -> avg=0.1901 r100=0.3736 r70=0.3425 r50=0.1083 r30=0.0738 r10=0.0522 (2s)
+LightGCN [curve_best_avg] {'embedding_dim': 256, 'epochs': 40, 'lr': 0.005, 'reg': 0.1} -> avg=0.1961 r100=0.3747 r70=0.3620 r50=0.1254 r30=0.0755 r10=0.0429 (5s)
+LightGCN [curve_best_avg] {'embedding_dim': 256, 'epochs': 160, 'lr': 0.005, 'reg': 0.1} -> avg=0.2095 r100=0.3755 r70=0.3646 r50=0.1586 r30=0.0877 r10=0.0609 (17s)
+LightGCN [curve_best_avg] {'embedding_dim': 256, 'epochs': 320, 'lr': 0.005, 'reg': 0.1} -> avg=0.2210 r100=0.3797 r70=0.3701 r50=0.1670 r30=0.1198 r10=0.0681 (32s)
+EASE^R [paper] {'lam': 10} -> avg=0.1698 r100=0.2991 r70=0.3126 r50=0.1347 r30=0.0704 r10=0.0322 (7s)
+EASE^R [base] {'lam': 0.1} -> avg=0.1625 r100=0.2891 r70=0.2885 r50=0.1326 r30=0.0704 r10=0.0322 (7s)
+EASE^R [base] {'lam': 0.2} -> avg=0.1636 r100=0.2918 r70=0.2922 r50=0.1313 r30=0.0704 r10=0.0322 (7s)
+EASE^R [base] {'lam': 0.5} -> avg=0.1640 r100=0.2903 r70=0.2939 r50=0.1332 r30=0.0704 r10=0.0322 (7s)
+EASE^R [base] {'lam': 1} -> avg=0.1639 r100=0.2881 r70=0.2990 r50=0.1297 r30=0.0704 r10=0.0322 (7s)
+EASE^R [base] {'lam': 5} -> avg=0.1683 r100=0.2993 r70=0.3045 r50=0.1353 r30=0.0704 r10=0.0322 (7s)
+EASE^R [base] {'lam': 50} -> avg=0.1697 r100=0.2990 r70=0.3139 r50=0.1330 r30=0.0704 r10=0.0322 (7s)
+EASE^R [base] {'lam': 100} -> avg=0.1697 r100=0.2998 r70=0.3136 r50=0.1325 r30=0.0704 r10=0.0322 (7s)
+EASE^R [base] {'lam': 500} -> avg=0.1695 r100=0.3001 r70=0.3123 r50=0.1325 r30=0.0704 r10=0.0322 (7s)
+EASE^R [base] {'lam': 1000} -> avg=0.1695 r100=0.3001 r70=0.3123 r50=0.1325 r30=0.0704 r10=0.0322 (7s)
+==> EASE^R: avg-best {'lam': 10} (0.1698); r100-best {'lam': 500} (0.3001); r70-best {'lam': 50} (0.3139); r50-best {'lam': 5} (0.1353); r30-best {'lam': 10} (0.0704); r10-best {'lam': 10} (0.0322)
+GF-CF [paper] {'alpha': 0.05, 'rank': 1024} -> avg=0.2115 r100=0.3889 r70=0.3003 r50=0.1943 r30=0.0973 r10=0.0765 (17s)
+GF-CF [base] {'alpha': 0.0, 'rank': 64} -> avg=0.1161 r100=0.2256 r70=0.2090 r50=0.0650 r30=0.0486 r10=0.0322 (17s)
+GF-CF [base] {'alpha': 0.05, 'rank': 64} -> avg=0.1428 r100=0.2522 r70=0.2337 r50=0.0790 r30=0.0841 r10=0.0648 (17s)
+GF-CF [base] {'alpha': 0.1, 'rank': 64} -> avg=0.1428 r100=0.2522 r70=0.2337 r50=0.0790 r30=0.0841 r10=0.0648 (17s)
+GF-CF [base] {'alpha': 0.3, 'rank': 64} -> avg=0.1428 r100=0.2522 r70=0.2337 r50=0.0790 r30=0.0841 r10=0.0648 (17s)
+GF-CF [base] {'alpha': 0.5, 'rank': 64} -> avg=0.1428 r100=0.2522 r70=0.2337 r50=0.0790 r30=0.0841 r10=0.0648 (17s)
+GF-CF [base] {'alpha': 0.0, 'rank': 128} -> avg=0.1161 r100=0.2256 r70=0.2090 r50=0.0650 r30=0.0486 r10=0.0322 (17s)
+GF-CF [base] {'alpha': 0.05, 'rank': 128} -> avg=0.1494 r100=0.2699 r70=0.2523 r50=0.0726 r30=0.0903 r10=0.0621 (18s)
+GF-CF [base] {'alpha': 0.1, 'rank': 128} -> avg=0.1494 r100=0.2699 r70=0.2523 r50=0.0726 r30=0.0903 r10=0.0621 (18s)
+GF-CF [base] {'alpha': 0.3, 'rank': 128} -> avg=0.1494 r100=0.2699 r70=0.2523 r50=0.0726 r30=0.0903 r10=0.0621 (17s)
+GF-CF [base] {'alpha': 0.5, 'rank': 128} -> avg=0.1494 r100=0.2699 r70=0.2523 r50=0.0726 r30=0.0903 r10=0.0621 (17s)
+GF-CF [base] {'alpha': 0.0, 'rank': 256} -> avg=0.1161 r100=0.2256 r70=0.2090 r50=0.0650 r30=0.0486 r10=0.0322 (17s)
+GF-CF [base] {'alpha': 0.05, 'rank': 256} -> avg=0.1549 r100=0.2903 r70=0.2633 r50=0.0753 r30=0.0918 r10=0.0535 (17s)
+GF-CF [base] {'alpha': 0.1, 'rank': 256} -> avg=0.1549 r100=0.2903 r70=0.2633 r50=0.0753 r30=0.0918 r10=0.0535 (20s)
+GF-CF [base] {'alpha': 0.3, 'rank': 256} -> avg=0.1549 r100=0.2903 r70=0.2633 r50=0.0753 r30=0.0918 r10=0.0535 (20s)
+GF-CF [base] {'alpha': 0.5, 'rank': 256} -> avg=0.1549 r100=0.2903 r70=0.2633 r50=0.0753 r30=0.0918 r10=0.0535 (20s)
+GF-CF [base] {'alpha': 0.0, 'rank': 512} -> avg=0.1161 r100=0.2256 r70=0.2090 r50=0.0650 r30=0.0486 r10=0.0322 (19s)
+GF-CF [base] {'alpha': 0.05, 'rank': 512} -> avg=0.1905 r100=0.3019 r70=0.2918 r50=0.2009 r30=0.0958 r10=0.0619 (20s)
+GF-CF [base] {'alpha': 0.1, 'rank': 512} -> avg=0.1905 r100=0.3019 r70=0.2918 r50=0.2009 r30=0.0958 r10=0.0619 (19s)
+GF-CF [base] {'alpha': 0.3, 'rank': 512} -> avg=0.1905 r100=0.3019 r70=0.2918 r50=0.2009 r30=0.0958 r10=0.0619 (17s)
+GF-CF [base] {'alpha': 0.5, 'rank': 512} -> avg=0.1905 r100=0.3019 r70=0.2918 r50=0.2009 r30=0.0958 r10=0.0619 (20s)
+GF-CF [base] {'alpha': 0.0, 'rank': 1024} -> avg=0.1161 r100=0.2256 r70=0.2090 r50=0.0650 r30=0.0486 r10=0.0322 (17s)
+GF-CF [base] {'alpha': 0.1, 'rank': 1024} -> avg=0.2115 r100=0.3889 r70=0.3003 r50=0.1943 r30=0.0973 r10=0.0765 (18s)
+GF-CF [base] {'alpha': 0.3, 'rank': 1024} -> avg=0.2111 r100=0.3873 r70=0.3003 r50=0.1943 r30=0.0973 r10=0.0765 (17s)
+GF-CF [base] {'alpha': 0.5, 'rank': 1024} -> avg=0.2111 r100=0.3873 r70=0.3003 r50=0.1943 r30=0.0973 r10=0.0765 (15s)
+GF-CF [base] {'alpha': 0.0, 'rank': 2048} -> avg=0.1161 r100=0.2256 r70=0.2090 r50=0.0650 r30=0.0486 r10=0.0322 (17s)
+GF-CF [base] {'alpha': 0.05, 'rank': 2048} -> avg=0.1825 r100=0.3066 r70=0.3055 r50=0.1517 r30=0.0879 r10=0.0608 (17s)
+GF-CF [base] {'alpha': 0.1, 'rank': 2048} -> avg=0.1820 r100=0.3051 r70=0.3047 r50=0.1517 r30=0.0879 r10=0.0608 (17s)
+GF-CF [base] {'alpha': 0.3, 'rank': 2048} -> avg=0.1811 r100=0.3024 r70=0.3030 r50=0.1517 r30=0.0879 r10=0.0608 (18s)
+GF-CF [base] {'alpha': 0.5, 'rank': 2048} -> avg=0.1804 r100=0.3005 r70=0.3011 r50=0.1517 r30=0.0879 r10=0.0608 (17s)
+==> GF-CF: avg-best {'alpha': 0.05, 'rank': 1024} (0.2115); r100-best {'alpha': 0.05, 'rank': 1024} (0.3889); r70-best {'alpha': 0.05, 'rank': 2048} (0.3055); r50-best {'alpha': 0.05, 'rank': 512} (0.2009); r30-best {'alpha': 0.05, 'rank': 1024} (0.0973); r10-best {'alpha': 0.05, 'rank': 1024} (0.0765)
+Turbo-CF [paper] {'alpha': 0.3, 'filter': 1, 's': 0.4} -> avg=0.1165 r100=0.2263 r70=0.2102 r50=0.0650 r30=0.0486 r10=0.0322 (4s)
+Turbo-CF [base] {'alpha': 0.3, 'filter': 1, 's': 0.2} -> avg=0.1164 r100=0.2267 r70=0.2093 r50=0.0650 r30=0.0486 r10=0.0322 (4s)
+Turbo-CF [base] {'alpha': 0.3, 'filter': 1, 's': 0.6} -> avg=0.1161 r100=0.2254 r70=0.2093 r50=0.0650 r30=0.0486 r10=0.0322 (5s)
+Turbo-CF [base] {'alpha': 0.3, 'filter': 1, 's': 0.8} -> avg=0.1165 r100=0.2263 r70=0.2102 r50=0.0650 r30=0.0486 r10=0.0322 (4s)
+Turbo-CF [base] {'alpha': 0.3, 'filter': 1, 's': 1.0} -> avg=0.1164 r100=0.2258 r70=0.2102 r50=0.0650 r30=0.0486 r10=0.0322 (5s)
+Turbo-CF [base] {'alpha': 0.5, 'filter': 1, 's': 0.2} -> avg=0.1161 r100=0.2263 r70=0.2082 r50=0.0650 r30=0.0486 r10=0.0322 (4s)
+Turbo-CF [base] {'alpha': 0.5, 'filter': 1, 's': 0.4} -> avg=0.1159 r100=0.2256 r70=0.2082 r50=0.0650 r30=0.0486 r10=0.0322 (5s)
+Turbo-CF [base] {'alpha': 0.5, 'filter': 1, 's': 0.6} -> avg=0.1158 r100=0.2251 r70=0.2082 r50=0.0650 r30=0.0486 r10=0.0322 (5s)
+Turbo-CF [base] {'alpha': 0.5, 'filter': 1, 's': 0.8} -> avg=0.1158 r100=0.2251 r70=0.2082 r50=0.0650 r30=0.0486 r10=0.0322 (5s)
+Turbo-CF [base] {'alpha': 0.5, 'filter': 1, 's': 1.0} -> avg=0.1161 r100=0.2256 r70=0.2090 r50=0.0650 r30=0.0486 r10=0.0322 (4s)
+Turbo-CF [base] {'alpha': 0.7, 'filter': 1, 's': 0.2} -> avg=0.1159 r100=0.2256 r70=0.2082 r50=0.0650 r30=0.0486 r10=0.0322 (5s)
+Turbo-CF [base] {'alpha': 0.7, 'filter': 1, 's': 0.4} -> avg=0.1159 r100=0.2248 r70=0.2090 r50=0.0650 r30=0.0486 r10=0.0322 (5s)
+Turbo-CF [base] {'alpha': 0.7, 'filter': 1, 's': 0.6} -> avg=0.1154 r100=0.2240 r70=0.2073 r50=0.0650 r30=0.0486 r10=0.0322 (5s)
+Turbo-CF [base] {'alpha': 0.7, 'filter': 1, 's': 0.8} -> avg=0.1154 r100=0.2237 r70=0.2073 r50=0.0650 r30=0.0486 r10=0.0322 (4s)
+Turbo-CF [base] {'alpha': 0.7, 'filter': 1, 's': 1.0} -> avg=0.1157 r100=0.2246 r70=0.2082 r50=0.0650 r30=0.0486 r10=0.0322 (5s)
+Turbo-CF [base] {'alpha': 0.8, 'filter': 1, 's': 0.2} -> avg=0.1162 r100=0.2265 r70=0.2087 r50=0.0650 r30=0.0486 r10=0.0322 (5s)
+==> Turbo-CF: avg-best {'alpha': 0.3, 'filter': 1, 's': 0.4} (0.1165); r100-best {'alpha': 0.3, 'filter': 1, 's': 0.2} (0.2267); r70-best {'alpha': 0.3, 'filter': 1, 's': 0.4} (0.2102); r50-best {'alpha': 0.3, 'filter': 1, 's': 0.4} (0.0650); r30-best {'alpha': 0.3, 'filter': 1, 's': 0.4} (0.0486); r10-best {'alpha': 0.3, 'filter': 1, 's': 0.4} (0.0322)
+MultVAE [paper] {'beta': 2.0, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 512, 'lr': 0.001} -> avg=0.1977 r100=0.3015 r70=0.2998 r50=0.1621 r30=0.1267 r10=0.0983 (2s)
+MultVAE [base] {'beta': 0.1, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 32, 'lr': 0.001} -> avg=0.1579 r100=0.2609 r70=0.2395 r50=0.1253 r30=0.0914 r10=0.0723 (2s)
+MultVAE [base] {'beta': 0.2, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 32, 'lr': 0.001} -> avg=0.1640 r100=0.2658 r70=0.2486 r50=0.1296 r30=0.0952 r10=0.0807 (2s)
+MultVAE [base] {'beta': 0.4, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 32, 'lr': 0.001} -> avg=0.1709 r100=0.2753 r70=0.2591 r50=0.1272 r30=0.1060 r10=0.0868 (2s)
+MultVAE [base] {'beta': 0.6, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 32, 'lr': 0.001} -> avg=0.1721 r100=0.2760 r70=0.2601 r50=0.1298 r30=0.1044 r10=0.0902 (2s)
+MultVAE [base] {'beta': 0.8, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 32, 'lr': 0.001} -> avg=0.1749 r100=0.2805 r70=0.2669 r50=0.1312 r30=0.1059 r10=0.0902 (2s)
+MultVAE [base] {'beta': 1.0, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 32, 'lr': 0.001} -> avg=0.1775 r100=0.2877 r70=0.2709 r50=0.1330 r30=0.1078 r10=0.0884 (2s)
+MultVAE [base] {'beta': 1.2, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 32, 'lr': 0.001} -> avg=0.1788 r100=0.2914 r70=0.2691 r50=0.1353 r30=0.1086 r10=0.0897 (2s)
+MultVAE [base] {'beta': 0.1, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 64, 'lr': 0.001} -> avg=0.1638 r100=0.2713 r70=0.2496 r50=0.1190 r30=0.0990 r10=0.0803 (2s)
+MultVAE [base] {'beta': 0.2, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 64, 'lr': 0.001} -> avg=0.1708 r100=0.2734 r70=0.2558 r50=0.1293 r30=0.1074 r10=0.0880 (2s)
+MultVAE [base] {'beta': 0.4, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 64, 'lr': 0.001} -> avg=0.1767 r100=0.2777 r70=0.2611 r50=0.1383 r30=0.1099 r10=0.0966 (2s)
+MultVAE [base] {'beta': 0.6, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 64, 'lr': 0.001} -> avg=0.1752 r100=0.2786 r70=0.2597 r50=0.1390 r30=0.1067 r10=0.0921 (2s)
+MultVAE [base] {'beta': 0.8, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 64, 'lr': 0.001} -> avg=0.1768 r100=0.2804 r70=0.2637 r50=0.1382 r30=0.1085 r10=0.0933 (2s)
+MultVAE [base] {'beta': 1.0, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 64, 'lr': 0.001} -> avg=0.1764 r100=0.2820 r70=0.2630 r50=0.1375 r30=0.1102 r10=0.0895 (2s)
+MultVAE [base] {'beta': 1.2, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 64, 'lr': 0.001} -> avg=0.1765 r100=0.2814 r70=0.2623 r50=0.1391 r30=0.1066 r10=0.0932 (2s)
+MultVAE [base] {'beta': 0.1, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> avg=0.1685 r100=0.2654 r70=0.2495 r50=0.1339 r30=0.1077 r10=0.0858 (2s)
+MultVAE [base] {'beta': 0.2, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> avg=0.1750 r100=0.2650 r70=0.2565 r50=0.1411 r30=0.1168 r10=0.0955 (2s)
+MultVAE [base] {'beta': 0.4, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> avg=0.1782 r100=0.2717 r70=0.2659 r50=0.1423 r30=0.1170 r10=0.0944 (2s)
+MultVAE [base] {'beta': 0.6, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> avg=0.1792 r100=0.2716 r70=0.2683 r50=0.1455 r30=0.1142 r10=0.0966 (2s)
+MultVAE [base] {'beta': 0.8, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> avg=0.1813 r100=0.2839 r70=0.2674 r50=0.1452 r30=0.1171 r10=0.0931 (2s)
+MultVAE [base] {'beta': 1.0, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> avg=0.1822 r100=0.2841 r70=0.2699 r50=0.1445 r30=0.1192 r10=0.0934 (2s)
+MultVAE [base] {'beta': 1.2, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> avg=0.1849 r100=0.2855 r70=0.2740 r50=0.1492 r30=0.1213 r10=0.0946 (2s)
+MultVAE [base] {'beta': 1.6, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> avg=0.1872 r100=0.2873 r70=0.2760 r50=0.1548 r30=0.1204 r10=0.0973 (2s)
+MultVAE [base] {'beta': 2.0, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> avg=0.1883 r100=0.2864 r70=0.2853 r50=0.1541 r30=0.1174 r10=0.0982 (2s)
+MultVAE [base] {'beta': 2.0, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 256, 'lr': 0.001} -> avg=0.1955 r100=0.3200 r70=0.3019 r50=0.1494 r30=0.1169 r10=0.0896 (2s)
+MultVAE [base] {'beta': 2.4, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> avg=0.1924 r100=0.2991 r70=0.2838 r50=0.1624 r30=0.1176 r10=0.0990 (2s)
+MultVAE [new] {'beta': 2.0, 'epochs': 200, 'hidden_dim': 600, 'latent_dim': 256, 'lr': 0.001} -> avg=0.1770 r100=0.2922 r70=0.2765 r50=0.1313 r30=0.1070 r10=0.0779 (4s)
+MultVAE [new] {'beta': 2.0, 'epochs': 400, 'hidden_dim': 600, 'latent_dim': 256, 'lr': 0.001} -> avg=0.1704 r100=0.2776 r70=0.2648 r50=0.1281 r30=0.1035 r10=0.0779 (7s)
+MultVAE [new] {'beta': 2.0, 'epochs': 200, 'hidden_dim': 600, 'latent_dim': 512, 'lr': 0.001} -> avg=0.1742 r100=0.2636 r70=0.2800 r50=0.1302 r30=0.1154 r10=0.0817 (4s)
+MultVAE [new] {'beta': 2.0, 'epochs': 400, 'hidden_dim': 600, 'latent_dim': 512, 'lr': 0.001} -> avg=0.1682 r100=0.2660 r70=0.2672 r50=0.1218 r30=0.1074 r10=0.0787 (8s)
+==> MultVAE: avg-best {'beta': 2.0, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 512, 'lr': 0.001} (0.1977); r100-best {'beta': 2.0, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 256, 'lr': 0.001} (0.3200); r70-best {'beta': 2.0, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 256, 'lr': 0.001} (0.3019); r50-best {'beta': 2.4, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} (0.1624); r30-best {'beta': 2.0, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 512, 'lr': 0.001} (0.1267); r10-best {'beta': 2.4, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} (0.0990)
+MultVAE [curve_paper] {'beta': 2.0, 'epochs': 10, 'hidden_dim': 600, 'latent_dim': 512, 'lr': 0.001} -> avg=0.1087 r100=0.1200 r70=0.1148 r50=0.1121 r30=0.1069 r10=0.0896 (1s)
+MultVAE [curve_paper] {'beta': 2.0, 'epochs': 20, 'hidden_dim': 600, 'latent_dim': 512, 'lr': 0.001} -> avg=0.1387 r100=0.1493 r70=0.1550 r50=0.1484 r30=0.1277 r10=0.1132 (1s)
+MultVAE [curve_paper] {'beta': 2.0, 'epochs': 40, 'hidden_dim': 600, 'latent_dim': 512, 'lr': 0.001} -> avg=0.1609 r100=0.1848 r70=0.1699 r50=0.1662 r30=0.1397 r10=0.1438 (2s)
+MultVAE [curve_paper] {'beta': 2.0, 'epochs': 160, 'hidden_dim': 600, 'latent_dim': 512, 'lr': 0.001} -> avg=0.1767 r100=0.2690 r70=0.2815 r50=0.1343 r30=0.1151 r10=0.0837 (4s)
+MultVAE [curve_paper] {'beta': 2.0, 'epochs': 320, 'hidden_dim': 600, 'latent_dim': 512, 'lr': 0.001} -> avg=0.1712 r100=0.2652 r70=0.2718 r50=0.1273 r30=0.1122 r10=0.0793 (6s)
+MultVAE [curve_best_10] {'beta': 2.4, 'epochs': 10, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> avg=0.1086 r100=0.1226 r70=0.1275 r50=0.1049 r30=0.1007 r10=0.0871 (1s)
+MultVAE [curve_best_10] {'beta': 2.4, 'epochs': 20, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> avg=0.1512 r100=0.1736 r70=0.1733 r50=0.1630 r30=0.1335 r10=0.1123 (1s)
+MultVAE [curve_best_10] {'beta': 2.4, 'epochs': 40, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> avg=0.1850 r100=0.2376 r70=0.2291 r50=0.1602 r30=0.1472 r10=0.1510 (2s)
+MultVAE [curve_best_10] {'beta': 2.4, 'epochs': 160, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> avg=0.1759 r100=0.2662 r70=0.2630 r50=0.1424 r30=0.1148 r10=0.0930 (3s)
+MultVAE [curve_best_10] {'beta': 2.4, 'epochs': 320, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> avg=0.1677 r100=0.2633 r70=0.2501 r50=0.1290 r30=0.1066 r10=0.0893 (6s)
+SAVED: /home/aiadmin/jingjianchao/sauir_v5/logs/v13 settings: 257

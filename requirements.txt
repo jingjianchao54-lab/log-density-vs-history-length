@@ -1,0 +1,11 @@
+numpy
+scipy
+pandas
+scikit-learn
+torch
+transformers
+sentence-transformers
+huggingface-hub
+matplotlib
+openpyxl
+psutil

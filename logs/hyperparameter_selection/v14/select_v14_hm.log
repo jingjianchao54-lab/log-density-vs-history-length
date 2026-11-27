@@ -1,0 +1,285 @@
+grid settings: {'BPR-MF': 55, 'LightGCN': 106, 'EASE^R': 10, 'GF-CF': 30, 'Turbo-CF': 16, 'MultVAE': 40} total 257
+Batches:   0%|          | 0/58 [00:00<?, ?it/s]Batches:   2%|▏         | 1/58 [00:00<00:15,  3.78it/s]Batches:   7%|▋         | 4/58 [00:00<00:04, 12.13it/s]Batches:  12%|█▏        | 7/58 [00:00<00:02, 17.23it/s]Batches:  19%|█▉        | 11/58 [00:00<00:02, 23.09it/s]Batches:  29%|██▉       | 17/58 [00:00<00:01, 32.36it/s]Batches:  43%|████▎     | 25/58 [00:00<00:00, 45.62it/s]Batches:  62%|██████▏   | 36/58 [00:00<00:00, 62.25it/s]Batches:  83%|████████▎ | 48/58 [00:01<00:00, 77.82it/s]Batches: 100%|██████████| 58/58 [00:01<00:00, 52.32it/s]
+Batches:   0%|          | 0/58 [00:00<?, ?it/s]Batches:   5%|▌         | 3/58 [00:00<00:01, 29.05it/s]Batches:  12%|█▏        | 7/58 [00:00<00:01, 31.25it/s]Batches:  21%|██        | 12/58 [00:00<00:01, 37.08it/s]Batches:  33%|███▎      | 19/58 [00:00<00:00, 47.50it/s]Batches:  48%|████▊     | 28/58 [00:00<00:00, 60.72it/s]Batches:  69%|██████▉   | 40/58 [00:00<00:00, 79.12it/s]Batches:  97%|█████████▋| 56/58 [00:00<00:00, 103.89it/s]Batches: 100%|██████████| 58/58 [00:00<00:00, 75.72it/s] 
+Batches:   0%|          | 0/58 [00:00<?, ?it/s]Batches:   7%|▋         | 4/58 [00:00<00:01, 31.95it/s]Batches:  17%|█▋        | 10/58 [00:00<00:01, 43.49it/s]Batches:  31%|███       | 18/58 [00:00<00:00, 58.30it/s]Batches:  50%|█████     | 29/58 [00:00<00:00, 76.73it/s]Batches:  79%|███████▉  | 46/58 [00:00<00:00, 107.97it/s]Batches: 100%|██████████| 58/58 [00:00<00:00, 96.62it/s] 
+Batches:   0%|          | 0/58 [00:00<?, ?it/s]Batches:   7%|▋         | 4/58 [00:00<00:01, 32.97it/s]Batches:  19%|█▉        | 11/58 [00:00<00:00, 49.84it/s]Batches:  34%|███▍      | 20/58 [00:00<00:00, 64.93it/s]Batches:  55%|█████▌    | 32/58 [00:00<00:00, 83.05it/s]Batches:  86%|████████▌ | 50/58 [00:00<00:00, 115.08it/s]Batches: 100%|██████████| 58/58 [00:00<00:00, 98.77it/s] 
+Batches:   0%|          | 0/58 [00:00<?, ?it/s]Batches:   7%|▋         | 4/58 [00:00<00:01, 34.91it/s]Batches:  19%|█▉        | 11/58 [00:00<00:00, 52.57it/s]Batches:  38%|███▊      | 22/58 [00:00<00:00, 75.26it/s]Batches:  66%|██████▌   | 38/58 [00:00<00:00, 106.06it/s]Batches: 100%|██████████| 58/58 [00:00<00:00, 110.88it/s]
+Batches:   0%|          | 0/130 [00:00<?, ?it/s]Batches:   3%|▎         | 4/130 [00:00<00:03, 32.20it/s]Batches:   7%|▋         | 9/130 [00:00<00:03, 37.90it/s]Batches:  12%|█▏        | 15/130 [00:00<00:02, 43.85it/s]Batches:  17%|█▋        | 22/130 [00:00<00:02, 50.97it/s]Batches:  23%|██▎       | 30/130 [00:00<00:01, 58.19it/s]Batches:  29%|██▉       | 38/130 [00:00<00:01, 64.28it/s]Batches:  37%|███▋      | 48/130 [00:00<00:01, 75.00it/s]Batches:  46%|████▌     | 60/130 [00:00<00:00, 86.64it/s]Batches:  55%|█████▌    | 72/130 [00:00<00:00, 95.82it/s]Batches:  66%|██████▌   | 86/130 [00:01<00:00, 107.51it/s]Batches:  78%|███████▊  | 101/130 [00:01<00:00, 118.96it/s]Batches:  91%|█████████ | 118/130 [00:01<00:00, 133.19it/s]Batches: 100%|██████████| 130/130 [00:01<00:00, 94.68it/s] 
+Batches:   0%|          | 0/120 [00:00<?, ?it/s]Batches:   3%|▎         | 4/120 [00:00<00:03, 31.19it/s]Batches:   8%|▊         | 9/120 [00:00<00:02, 38.96it/s]Batches:  12%|█▎        | 15/120 [00:00<00:02, 46.82it/s]Batches:  19%|█▉        | 23/120 [00:00<00:01, 56.35it/s]Batches:  26%|██▌       | 31/120 [00:00<00:01, 63.61it/s]Batches:  33%|███▎      | 40/120 [00:00<00:01, 70.96it/s]Batches:  42%|████▎     | 51/120 [00:00<00:00, 82.18it/s]Batches:  52%|█████▎    | 63/120 [00:00<00:00, 93.53it/s]Batches:  64%|██████▍   | 77/120 [00:00<00:00, 107.17it/s]Batches:  77%|███████▋  | 92/120 [00:01<00:00, 118.24it/s]Batches:  92%|█████████▏| 110/120 [00:01<00:00, 135.00it/s]Batches: 100%|██████████| 120/120 [00:01<00:00, 97.22it/s] 
+Batches:   0%|          | 0/73 [00:00<?, ?it/s]Batches:   5%|▌         | 4/73 [00:00<00:02, 33.49it/s]Batches:  14%|█▎        | 10/73 [00:00<00:01, 44.95it/s]Batches:  25%|██▍       | 18/73 [00:00<00:00, 56.92it/s]Batches:  38%|███▊      | 28/73 [00:00<00:00, 70.50it/s]Batches:  55%|█████▍    | 40/73 [00:00<00:00, 86.97it/s]Batches:  75%|███████▌  | 55/73 [00:00<00:00, 105.16it/s]Batches:  99%|█████████▊| 72/73 [00:00<00:00, 124.43it/s]Batches: 100%|██████████| 73/73 [00:00<00:00, 95.33it/s] 
+Batches:   0%|          | 0/56 [00:00<?, ?it/s]Batches:   7%|▋         | 4/56 [00:00<00:01, 38.03it/s]Batches:  20%|█▉        | 11/56 [00:00<00:00, 52.99it/s]Batches:  34%|███▍      | 19/56 [00:00<00:00, 62.38it/s]Batches:  52%|█████▏    | 29/56 [00:00<00:00, 74.57it/s]Batches:  75%|███████▌  | 42/56 [00:00<00:00, 92.11it/s]Batches: 100%|██████████| 56/56 [00:00<00:00, 90.48it/s]
+Batches:   0%|          | 0/46 [00:00<?, ?it/s]Batches:   9%|▊         | 4/46 [00:00<00:01, 39.70it/s]Batches:  24%|██▍       | 11/46 [00:00<00:00, 57.00it/s]Batches:  46%|████▌     | 21/46 [00:00<00:00, 76.16it/s]Batches:  76%|███████▌  | 35/46 [00:00<00:00, 98.47it/s]Batches: 100%|██████████| 46/46 [00:00<00:00, 96.36it/s]
+category=Handmade_Products train_users=2903 pool_items=3659 validation=425
+world: {"validation_users": 425, "train_rows": 8319, "global10_rows": 2932, "world_rows": 7592, "world_share": 0.912609688664503, "world_rows_per_pool_item": 2.074883848045914, "validation_rows_full": 1155, "validation_rows_kept": 428}
+repro BPR-MF: stored=0.0579015799 now=0.0579015799
+/home/aiadmin/jingjianchao/sauir_v5/src/canonical_v2_pipeline.py:881: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)
+  return torch.sparse_coo_tensor(idx,values,(n_users+n_items,n_users+n_items),device=device).coalesce()
+repro LightGCN: stored=0.0713465684 now=0.0713465684
+repro EASE^R: stored=0.0321616615 now=0.0321616615
+repro GF-CF: stored=0.0764824765 now=0.0764824765
+repro Turbo-CF: stored=0.0321616615 now=0.0321616615
+repro MultVAE: stored=0.0982992323 now=0.0982992323
+BPR-MF [paper] {'embedding_dim': 256, 'epochs': 80, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1381 (global 0.0579, 1s)
+BPR-MF [base] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.001, 'reg': 0.0001} -> fw=0.1051 (global 0.0610, 1s)
+BPR-MF [base] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.002, 'reg': 0.0001} -> fw=0.1255 (global 0.0578, 1s)
+BPR-MF [base] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.005, 'reg': 0.0001} -> fw=0.1284 (global 0.0527, 1s)
+BPR-MF [base] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1222 (global 0.0509, 1s)
+BPR-MF [base] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.02, 'reg': 0.0001} -> fw=0.1223 (global 0.0475, 1s)
+BPR-MF [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.001, 'reg': 0.0001} -> fw=0.1319 (global 0.0670, 1s)
+BPR-MF [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.002, 'reg': 0.0001} -> fw=0.1435 (global 0.0689, 1s)
+BPR-MF [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.005, 'reg': 0.0001} -> fw=0.1382 (global 0.0673, 1s)
+BPR-MF [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1403 (global 0.0660, 1s)
+BPR-MF [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.02, 'reg': 0.0001} -> fw=0.1356 (global 0.0650, 1s)
+BPR-MF [base] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.001, 'reg': 0.0001} -> fw=0.1197 (global 0.0676, 1s)
+BPR-MF [base] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.002, 'reg': 0.0001} -> fw=0.1270 (global 0.0680, 1s)
+BPR-MF [base] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.005, 'reg': 0.0001} -> fw=0.1313 (global 0.0750, 1s)
+BPR-MF [base] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1336 (global 0.0735, 1s)
+BPR-MF [base] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.02, 'reg': 0.0001} -> fw=0.1312 (global 0.0623, 1s)
+BPR-MF [new] {'embedding_dim': 128, 'epochs': 200, 'lr': 0.005, 'reg': 0.0001} -> fw=0.1378 (global 0.0773, 2s)
+BPR-MF [new] {'embedding_dim': 128, 'epochs': 400, 'lr': 0.005, 'reg': 0.0001} -> fw=0.1395 (global 0.0727, 3s)
+BPR-MF [new] {'embedding_dim': 128, 'epochs': 200, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1335 (global 0.0718, 2s)
+BPR-MF [new] {'embedding_dim': 128, 'epochs': 400, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1476 (global 0.0723, 3s)
+BPR-MF [new] {'embedding_dim': 128, 'epochs': 200, 'lr': 0.02, 'reg': 0.0001} -> fw=0.1385 (global 0.0626, 2s)
+BPR-MF [new] {'embedding_dim': 128, 'epochs': 400, 'lr': 0.02, 'reg': 0.0001} -> fw=0.1507 (global 0.0674, 4s)
+BPR-MF [new] {'embedding_dim': 256, 'epochs': 80, 'lr': 0.005, 'reg': 0.0001} -> fw=0.1352 (global 0.0591, 1s)
+BPR-MF [new] {'embedding_dim': 256, 'epochs': 200, 'lr': 0.005, 'reg': 0.0001} -> fw=0.1394 (global 0.0566, 2s)
+BPR-MF [new] {'embedding_dim': 256, 'epochs': 400, 'lr': 0.005, 'reg': 0.0001} -> fw=0.1469 (global 0.0573, 4s)
+BPR-MF [new] {'embedding_dim': 256, 'epochs': 200, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1420 (global 0.0560, 2s)
+BPR-MF [new] {'embedding_dim': 256, 'epochs': 400, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1542 (global 0.0544, 4s)
+BPR-MF [new] {'embedding_dim': 256, 'epochs': 80, 'lr': 0.02, 'reg': 0.0001} -> fw=0.1354 (global 0.0533, 1s)
+BPR-MF [new] {'embedding_dim': 256, 'epochs': 200, 'lr': 0.02, 'reg': 0.0001} -> fw=0.1500 (global 0.0545, 2s)
+BPR-MF [new] {'embedding_dim': 256, 'epochs': 400, 'lr': 0.02, 'reg': 0.0001} -> fw=0.1689 (global 0.0600, 4s)
+BPR-MF [new] {'embedding_dim': 512, 'epochs': 80, 'lr': 0.005, 'reg': 0.0001} -> fw=0.1394 (global 0.0609, 1s)
+BPR-MF [new] {'embedding_dim': 512, 'epochs': 200, 'lr': 0.005, 'reg': 0.0001} -> fw=0.1425 (global 0.0584, 2s)
+BPR-MF [new] {'embedding_dim': 512, 'epochs': 400, 'lr': 0.005, 'reg': 0.0001} -> fw=0.1501 (global 0.0561, 4s)
+BPR-MF [new] {'embedding_dim': 512, 'epochs': 80, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1370 (global 0.0626, 1s)
+BPR-MF [new] {'embedding_dim': 512, 'epochs': 200, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1407 (global 0.0607, 2s)
+BPR-MF [new] {'embedding_dim': 512, 'epochs': 400, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1569 (global 0.0567, 4s)
+BPR-MF [new] {'embedding_dim': 512, 'epochs': 80, 'lr': 0.02, 'reg': 0.0001} -> fw=0.1264 (global 0.0587, 1s)
+BPR-MF [new] {'embedding_dim': 512, 'epochs': 200, 'lr': 0.02, 'reg': 0.0001} -> fw=0.1373 (global 0.0614, 2s)
+BPR-MF [new] {'embedding_dim': 512, 'epochs': 400, 'lr': 0.02, 'reg': 0.0001} -> fw=0.1738 (global 0.0610, 4s)
+BPR-MF [edge_avg_epochs] {'embedding_dim': 512, 'epochs': 800, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1955 (global 0.0590, 7s)
+BPR-MF [curve_paper] {'embedding_dim': 256, 'epochs': 10, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1248 (global 0.0579, 0s)
+BPR-MF [curve_paper] {'embedding_dim': 256, 'epochs': 20, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1340 (global 0.0586, 0s)
+BPR-MF [curve_paper] {'embedding_dim': 256, 'epochs': 40, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1371 (global 0.0575, 1s)
+BPR-MF [curve_paper] {'embedding_dim': 256, 'epochs': 160, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1397 (global 0.0569, 2s)
+BPR-MF [curve_paper] {'embedding_dim': 256, 'epochs': 320, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1506 (global 0.0551, 3s)
+BPR-MF [curve_best_avg] {'embedding_dim': 512, 'epochs': 10, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1206 (global 0.0697, 0s)
+BPR-MF [curve_best_avg] {'embedding_dim': 512, 'epochs': 20, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1308 (global 0.0669, 0s)
+BPR-MF [curve_best_avg] {'embedding_dim': 512, 'epochs': 40, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1314 (global 0.0654, 1s)
+BPR-MF [curve_best_avg] {'embedding_dim': 512, 'epochs': 160, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1365 (global 0.0630, 2s)
+BPR-MF [curve_best_avg] {'embedding_dim': 512, 'epochs': 320, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1475 (global 0.0548, 3s)
+BPR-MF [curve_best_10] {'embedding_dim': 128, 'epochs': 10, 'lr': 0.005, 'reg': 0.0001} -> fw=0.0816 (global 0.0734, 0s)
+BPR-MF [curve_best_10] {'embedding_dim': 128, 'epochs': 20, 'lr': 0.005, 'reg': 0.0001} -> fw=0.1137 (global 0.0748, 0s)
+BPR-MF [curve_best_10] {'embedding_dim': 128, 'epochs': 40, 'lr': 0.005, 'reg': 0.0001} -> fw=0.1289 (global 0.0720, 0s)
+BPR-MF [curve_best_10] {'embedding_dim': 128, 'epochs': 160, 'lr': 0.005, 'reg': 0.0001} -> fw=0.1375 (global 0.0772, 2s)
+BPR-MF [curve_best_10] {'embedding_dim': 128, 'epochs': 320, 'lr': 0.005, 'reg': 0.0001} -> fw=0.1397 (global 0.0735, 3s)
+LightGCN [paper] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.002, 'reg': 0.1} -> fw=0.2544 (global 0.0713, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.001, 'reg': 1e-05} -> fw=0.2136 (global 0.0737, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.001, 'reg': 0.0001} -> fw=0.2137 (global 0.0737, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.001, 'reg': 0.001} -> fw=0.2144 (global 0.0739, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.001, 'reg': 0.003} -> fw=0.2145 (global 0.0740, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.001, 'reg': 0.01} -> fw=0.2177 (global 0.0760, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.002, 'reg': 1e-05} -> fw=0.2178 (global 0.0733, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.002, 'reg': 0.0001} -> fw=0.2178 (global 0.0733, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.002, 'reg': 0.001} -> fw=0.2183 (global 0.0734, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.002, 'reg': 0.003} -> fw=0.2183 (global 0.0740, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.002, 'reg': 0.01} -> fw=0.2196 (global 0.0768, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.005, 'reg': 1e-05} -> fw=0.2039 (global 0.0662, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.005, 'reg': 0.0001} -> fw=0.2016 (global 0.0662, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.005, 'reg': 0.001} -> fw=0.2014 (global 0.0667, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.005, 'reg': 0.003} -> fw=0.2022 (global 0.0673, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.005, 'reg': 0.01} -> fw=0.2133 (global 0.0658, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.01, 'reg': 1e-05} -> fw=0.1943 (global 0.0676, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.01, 'reg': 0.0001} -> fw=0.1922 (global 0.0676, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.01, 'reg': 0.001} -> fw=0.1885 (global 0.0652, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.01, 'reg': 0.003} -> fw=0.1961 (global 0.0658, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.01, 'reg': 0.01} -> fw=0.2204 (global 0.0681, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.002, 'reg': 0.03} -> fw=0.2318 (global 0.0715, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.002, 'reg': 0.3} -> fw=0.0769 (global 0.0484, 2s)
+LightGCN [base] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.002, 'reg': 1.0} -> fw=0.0579 (global 0.0459, 2s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.001, 'reg': 0.03} -> fw=0.2024 (global 0.0643, 2s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.001, 'reg': 0.1} -> fw=0.2283 (global 0.0692, 2s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.002, 'reg': 0.03} -> fw=0.2088 (global 0.0577, 2s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.002, 'reg': 0.1} -> fw=0.2407 (global 0.0639, 2s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.005, 'reg': 0.03} -> fw=0.2165 (global 0.0480, 2s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 80, 'lr': 0.005, 'reg': 0.1} -> fw=0.2585 (global 0.0510, 2s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 200, 'lr': 0.001, 'reg': 0.03} -> fw=0.2169 (global 0.0583, 4s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 200, 'lr': 0.001, 'reg': 0.1} -> fw=0.2494 (global 0.0603, 4s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 200, 'lr': 0.002, 'reg': 0.03} -> fw=0.2163 (global 0.0502, 4s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 200, 'lr': 0.002, 'reg': 0.1} -> fw=0.2531 (global 0.0553, 4s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 200, 'lr': 0.005, 'reg': 0.03} -> fw=0.2359 (global 0.0474, 4s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 200, 'lr': 0.005, 'reg': 0.1} -> fw=0.2585 (global 0.0506, 4s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 400, 'lr': 0.001, 'reg': 0.03} -> fw=0.2265 (global 0.0511, 9s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 400, 'lr': 0.001, 'reg': 0.1} -> fw=0.2616 (global 0.0560, 9s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 400, 'lr': 0.002, 'reg': 0.03} -> fw=0.2404 (global 0.0458, 9s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 400, 'lr': 0.002, 'reg': 0.1} -> fw=0.2739 (global 0.0589, 9s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 400, 'lr': 0.005, 'reg': 0.03} -> fw=0.2517 (global 0.0469, 9s)
+LightGCN [new] {'embedding_dim': 32, 'epochs': 400, 'lr': 0.005, 'reg': 0.1} -> fw=0.2811 (global 0.0587, 9s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.001, 'reg': 0.03} -> fw=0.2237 (global 0.0787, 2s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.001, 'reg': 0.1} -> fw=0.2500 (global 0.0736, 2s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.005, 'reg': 0.03} -> fw=0.2381 (global 0.0657, 2s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 80, 'lr': 0.005, 'reg': 0.1} -> fw=0.2809 (global 0.0727, 2s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 200, 'lr': 0.001, 'reg': 0.03} -> fw=0.2342 (global 0.0739, 4s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 200, 'lr': 0.001, 'reg': 0.1} -> fw=0.2663 (global 0.0662, 4s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 200, 'lr': 0.002, 'reg': 0.03} -> fw=0.2367 (global 0.0635, 4s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 200, 'lr': 0.002, 'reg': 0.1} -> fw=0.2687 (global 0.0683, 4s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 200, 'lr': 0.005, 'reg': 0.03} -> fw=0.2591 (global 0.0687, 4s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 200, 'lr': 0.005, 'reg': 0.1} -> fw=0.2754 (global 0.0730, 4s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 400, 'lr': 0.001, 'reg': 0.03} -> fw=0.2416 (global 0.0695, 9s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 400, 'lr': 0.001, 'reg': 0.1} -> fw=0.2747 (global 0.0649, 9s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 400, 'lr': 0.002, 'reg': 0.03} -> fw=0.2592 (global 0.0665, 9s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 400, 'lr': 0.002, 'reg': 0.1} -> fw=0.2801 (global 0.0686, 9s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 400, 'lr': 0.005, 'reg': 0.03} -> fw=0.2750 (global 0.0667, 9s)
+LightGCN [new] {'embedding_dim': 64, 'epochs': 400, 'lr': 0.005, 'reg': 0.1} -> fw=0.2856 (global 0.0696, 9s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.001, 'reg': 0.03} -> fw=0.2289 (global 0.0645, 2s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.001, 'reg': 0.1} -> fw=0.2605 (global 0.0685, 2s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.002, 'reg': 0.03} -> fw=0.2324 (global 0.0634, 2s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.002, 'reg': 0.1} -> fw=0.2690 (global 0.0652, 2s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.005, 'reg': 0.03} -> fw=0.2518 (global 0.0608, 2s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 80, 'lr': 0.005, 'reg': 0.1} -> fw=0.2738 (global 0.0625, 2s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 200, 'lr': 0.001, 'reg': 0.03} -> fw=0.2440 (global 0.0662, 4s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 200, 'lr': 0.001, 'reg': 0.1} -> fw=0.2728 (global 0.0617, 4s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 200, 'lr': 0.002, 'reg': 0.03} -> fw=0.2482 (global 0.0618, 4s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 200, 'lr': 0.002, 'reg': 0.1} -> fw=0.2729 (global 0.0673, 5s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 200, 'lr': 0.005, 'reg': 0.03} -> fw=0.2568 (global 0.0607, 4s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 200, 'lr': 0.005, 'reg': 0.1} -> fw=0.2737 (global 0.0631, 4s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 400, 'lr': 0.001, 'reg': 0.03} -> fw=0.2555 (global 0.0673, 9s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 400, 'lr': 0.001, 'reg': 0.1} -> fw=0.2822 (global 0.0679, 9s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 400, 'lr': 0.002, 'reg': 0.03} -> fw=0.2661 (global 0.0628, 9s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 400, 'lr': 0.002, 'reg': 0.1} -> fw=0.2807 (global 0.0716, 9s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 400, 'lr': 0.005, 'reg': 0.03} -> fw=0.2806 (global 0.0711, 9s)
+LightGCN [new] {'embedding_dim': 128, 'epochs': 400, 'lr': 0.005, 'reg': 0.1} -> fw=0.2814 (global 0.0776, 9s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 80, 'lr': 0.001, 'reg': 0.03} -> fw=0.2324 (global 0.0625, 2s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 80, 'lr': 0.001, 'reg': 0.1} -> fw=0.2488 (global 0.0639, 2s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 80, 'lr': 0.002, 'reg': 0.03} -> fw=0.2387 (global 0.0583, 2s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 80, 'lr': 0.002, 'reg': 0.1} -> fw=0.2599 (global 0.0547, 2s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 80, 'lr': 0.005, 'reg': 0.03} -> fw=0.2496 (global 0.0467, 2s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 80, 'lr': 0.005, 'reg': 0.1} -> fw=0.2668 (global 0.0394, 2s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 200, 'lr': 0.001, 'reg': 0.03} -> fw=0.2448 (global 0.0572, 4s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 200, 'lr': 0.001, 'reg': 0.1} -> fw=0.2637 (global 0.0624, 4s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 200, 'lr': 0.002, 'reg': 0.03} -> fw=0.2549 (global 0.0604, 4s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 200, 'lr': 0.002, 'reg': 0.1} -> fw=0.2667 (global 0.0589, 4s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 200, 'lr': 0.005, 'reg': 0.03} -> fw=0.2532 (global 0.0557, 4s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 200, 'lr': 0.005, 'reg': 0.1} -> fw=0.2700 (global 0.0617, 4s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 400, 'lr': 0.001, 'reg': 0.03} -> fw=0.2618 (global 0.0538, 9s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 400, 'lr': 0.001, 'reg': 0.1} -> fw=0.2823 (global 0.0641, 9s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 400, 'lr': 0.002, 'reg': 0.03} -> fw=0.2732 (global 0.0597, 9s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 400, 'lr': 0.002, 'reg': 0.1} -> fw=0.2831 (global 0.0589, 9s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 400, 'lr': 0.005, 'reg': 0.03} -> fw=0.2725 (global 0.0582, 9s)
+LightGCN [new] {'embedding_dim': 256, 'epochs': 400, 'lr': 0.005, 'reg': 0.1} -> fw=0.2752 (global 0.0761, 9s)
+LightGCN [edge_avg_embedding_dim] {'embedding_dim': 512, 'epochs': 400, 'lr': 0.005, 'reg': 0.1} -> fw=0.2778 (global 0.0783, 9s)
+LightGCN [edge_avg_epochs] {'embedding_dim': 256, 'epochs': 800, 'lr': 0.005, 'reg': 0.1} -> fw=0.2910 (global 0.1053, 18s)
+LightGCN [curve_paper] {'embedding_dim': 64, 'epochs': 10, 'lr': 0.002, 'reg': 0.1} -> fw=0.1226 (global 0.0591, 0s)
+LightGCN [curve_paper] {'embedding_dim': 64, 'epochs': 20, 'lr': 0.002, 'reg': 0.1} -> fw=0.1828 (global 0.0697, 1s)
+LightGCN [curve_paper] {'embedding_dim': 64, 'epochs': 40, 'lr': 0.002, 'reg': 0.1} -> fw=0.2424 (global 0.0741, 1s)
+LightGCN [curve_paper] {'embedding_dim': 64, 'epochs': 160, 'lr': 0.002, 'reg': 0.1} -> fw=0.2699 (global 0.0651, 4s)
+LightGCN [curve_paper] {'embedding_dim': 64, 'epochs': 320, 'lr': 0.002, 'reg': 0.1} -> fw=0.2785 (global 0.0651, 7s)
+LightGCN [curve_best_avg] {'embedding_dim': 256, 'epochs': 10, 'lr': 0.005, 'reg': 0.1} -> fw=0.2147 (global 0.0547, 0s)
+LightGCN [curve_best_avg] {'embedding_dim': 256, 'epochs': 20, 'lr': 0.005, 'reg': 0.1} -> fw=0.2399 (global 0.0522, 1s)
+LightGCN [curve_best_avg] {'embedding_dim': 256, 'epochs': 40, 'lr': 0.005, 'reg': 0.1} -> fw=0.2635 (global 0.0429, 1s)
+LightGCN [curve_best_avg] {'embedding_dim': 256, 'epochs': 160, 'lr': 0.005, 'reg': 0.1} -> fw=0.2673 (global 0.0609, 4s)
+LightGCN [curve_best_avg] {'embedding_dim': 256, 'epochs': 320, 'lr': 0.005, 'reg': 0.1} -> fw=0.2827 (global 0.0681, 7s)
+EASE^R [paper] {'lam': 10} -> fw=0.2030 (global 0.0322, 2s)
+EASE^R [base] {'lam': 0.1} -> fw=0.1996 (global 0.0322, 1s)
+EASE^R [base] {'lam': 0.2} -> fw=0.2006 (global 0.0322, 2s)
+EASE^R [base] {'lam': 0.5} -> fw=0.1999 (global 0.0322, 1s)
+EASE^R [base] {'lam': 1} -> fw=0.2081 (global 0.0322, 1s)
+EASE^R [base] {'lam': 5} -> fw=0.2057 (global 0.0322, 1s)
+EASE^R [base] {'lam': 50} -> fw=0.1994 (global 0.0322, 1s)
+EASE^R [base] {'lam': 100} -> fw=0.1989 (global 0.0322, 1s)
+EASE^R [base] {'lam': 500} -> fw=0.1971 (global 0.0322, 1s)
+EASE^R [base] {'lam': 1000} -> fw=0.1971 (global 0.0322, 1s)
+GF-CF [paper] {'alpha': 0.05, 'rank': 1024} -> fw=0.2004 (global 0.0765, 4s)
+GF-CF [base] {'alpha': 0.0, 'rank': 64} -> fw=0.1141 (global 0.0322, 3s)
+GF-CF [base] {'alpha': 0.05, 'rank': 64} -> fw=0.1405 (global 0.0648, 3s)
+GF-CF [base] {'alpha': 0.1, 'rank': 64} -> fw=0.1405 (global 0.0648, 3s)
+GF-CF [base] {'alpha': 0.3, 'rank': 64} -> fw=0.1405 (global 0.0648, 3s)
+GF-CF [base] {'alpha': 0.5, 'rank': 64} -> fw=0.1405 (global 0.0648, 3s)
+GF-CF [base] {'alpha': 0.0, 'rank': 128} -> fw=0.1141 (global 0.0322, 3s)
+GF-CF [base] {'alpha': 0.05, 'rank': 128} -> fw=0.1602 (global 0.0621, 3s)
+GF-CF [base] {'alpha': 0.1, 'rank': 128} -> fw=0.1602 (global 0.0621, 3s)
+GF-CF [base] {'alpha': 0.3, 'rank': 128} -> fw=0.1602 (global 0.0621, 3s)
+GF-CF [base] {'alpha': 0.5, 'rank': 128} -> fw=0.1602 (global 0.0621, 3s)
+GF-CF [base] {'alpha': 0.0, 'rank': 256} -> fw=0.1141 (global 0.0322, 3s)
+GF-CF [base] {'alpha': 0.05, 'rank': 256} -> fw=0.1738 (global 0.0535, 3s)
+GF-CF [base] {'alpha': 0.1, 'rank': 256} -> fw=0.1738 (global 0.0535, 3s)
+GF-CF [base] {'alpha': 0.3, 'rank': 256} -> fw=0.1738 (global 0.0535, 3s)
+GF-CF [base] {'alpha': 0.5, 'rank': 256} -> fw=0.1738 (global 0.0535, 5s)
+GF-CF [base] {'alpha': 0.0, 'rank': 512} -> fw=0.1141 (global 0.0322, 4s)
+GF-CF [base] {'alpha': 0.05, 'rank': 512} -> fw=0.1980 (global 0.0619, 4s)
+GF-CF [base] {'alpha': 0.1, 'rank': 512} -> fw=0.1980 (global 0.0619, 4s)
+GF-CF [base] {'alpha': 0.3, 'rank': 512} -> fw=0.1980 (global 0.0619, 4s)
+GF-CF [base] {'alpha': 0.5, 'rank': 512} -> fw=0.1980 (global 0.0619, 4s)
+GF-CF [base] {'alpha': 0.0, 'rank': 1024} -> fw=0.1141 (global 0.0322, 4s)
+GF-CF [base] {'alpha': 0.1, 'rank': 1024} -> fw=0.2004 (global 0.0765, 4s)
+GF-CF [base] {'alpha': 0.3, 'rank': 1024} -> fw=0.2022 (global 0.0765, 4s)
+GF-CF [base] {'alpha': 0.5, 'rank': 1024} -> fw=0.2022 (global 0.0765, 4s)
+GF-CF [base] {'alpha': 0.0, 'rank': 2048} -> fw=0.1141 (global 0.0322, 4s)
+GF-CF [base] {'alpha': 0.05, 'rank': 2048} -> fw=0.2068 (global 0.0608, 4s)
+GF-CF [base] {'alpha': 0.1, 'rank': 2048} -> fw=0.2068 (global 0.0608, 4s)
+GF-CF [base] {'alpha': 0.3, 'rank': 2048} -> fw=0.2086 (global 0.0608, 4s)
+GF-CF [base] {'alpha': 0.5, 'rank': 2048} -> fw=0.2077 (global 0.0608, 4s)
+Turbo-CF [paper] {'alpha': 0.3, 'filter': 1, 's': 0.4} -> fw=0.1141 (global 0.0322, 1s)
+Turbo-CF [base] {'alpha': 0.3, 'filter': 1, 's': 0.2} -> fw=0.1141 (global 0.0322, 1s)
+Turbo-CF [base] {'alpha': 0.3, 'filter': 1, 's': 0.6} -> fw=0.1141 (global 0.0322, 1s)
+Turbo-CF [base] {'alpha': 0.3, 'filter': 1, 's': 0.8} -> fw=0.1141 (global 0.0322, 1s)
+Turbo-CF [base] {'alpha': 0.3, 'filter': 1, 's': 1.0} -> fw=0.1141 (global 0.0322, 1s)
+Turbo-CF [base] {'alpha': 0.5, 'filter': 1, 's': 0.2} -> fw=0.1141 (global 0.0322, 1s)
+Turbo-CF [base] {'alpha': 0.5, 'filter': 1, 's': 0.4} -> fw=0.1141 (global 0.0322, 1s)
+Turbo-CF [base] {'alpha': 0.5, 'filter': 1, 's': 0.6} -> fw=0.1141 (global 0.0322, 1s)
+Turbo-CF [base] {'alpha': 0.5, 'filter': 1, 's': 0.8} -> fw=0.1141 (global 0.0322, 1s)
+Turbo-CF [base] {'alpha': 0.5, 'filter': 1, 's': 1.0} -> fw=0.1141 (global 0.0322, 1s)
+Turbo-CF [base] {'alpha': 0.7, 'filter': 1, 's': 0.2} -> fw=0.1150 (global 0.0322, 1s)
+Turbo-CF [base] {'alpha': 0.7, 'filter': 1, 's': 0.4} -> fw=0.1150 (global 0.0322, 1s)
+Turbo-CF [base] {'alpha': 0.7, 'filter': 1, 's': 0.6} -> fw=0.1150 (global 0.0322, 1s)
+Turbo-CF [base] {'alpha': 0.7, 'filter': 1, 's': 0.8} -> fw=0.1150 (global 0.0322, 1s)
+Turbo-CF [base] {'alpha': 0.7, 'filter': 1, 's': 1.0} -> fw=0.1150 (global 0.0322, 1s)
+Turbo-CF [base] {'alpha': 0.8, 'filter': 1, 's': 0.2} -> fw=0.1150 (global 0.0322, 1s)
+MultVAE [paper] {'beta': 2.0, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 512, 'lr': 0.001} -> fw=0.2203 (global 0.0983, 1s)
+MultVAE [base] {'beta': 0.1, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 32, 'lr': 0.001} -> fw=0.1703 (global 0.0723, 0s)
+MultVAE [base] {'beta': 0.2, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 32, 'lr': 0.001} -> fw=0.1761 (global 0.0807, 0s)
+MultVAE [base] {'beta': 0.4, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 32, 'lr': 0.001} -> fw=0.1809 (global 0.0868, 0s)
+MultVAE [base] {'beta': 0.6, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 32, 'lr': 0.001} -> fw=0.1865 (global 0.0902, 0s)
+MultVAE [base] {'beta': 0.8, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 32, 'lr': 0.001} -> fw=0.1875 (global 0.0902, 0s)
+MultVAE [base] {'beta': 1.0, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 32, 'lr': 0.001} -> fw=0.1923 (global 0.0884, 0s)
+MultVAE [base] {'beta': 1.2, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 32, 'lr': 0.001} -> fw=0.1947 (global 0.0897, 0s)
+MultVAE [base] {'beta': 0.1, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 64, 'lr': 0.001} -> fw=0.1985 (global 0.0803, 0s)
+MultVAE [base] {'beta': 0.2, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 64, 'lr': 0.001} -> fw=0.2026 (global 0.0880, 0s)
+MultVAE [base] {'beta': 0.4, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 64, 'lr': 0.001} -> fw=0.2040 (global 0.0966, 0s)
+MultVAE [base] {'beta': 0.6, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 64, 'lr': 0.001} -> fw=0.2013 (global 0.0921, 0s)
+MultVAE [base] {'beta': 0.8, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 64, 'lr': 0.001} -> fw=0.2082 (global 0.0933, 0s)
+MultVAE [base] {'beta': 1.0, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 64, 'lr': 0.001} -> fw=0.2114 (global 0.0895, 0s)
+MultVAE [base] {'beta': 1.2, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 64, 'lr': 0.001} -> fw=0.2124 (global 0.0932, 0s)
+MultVAE [base] {'beta': 0.1, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> fw=0.1854 (global 0.0858, 0s)
+MultVAE [base] {'beta': 0.2, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> fw=0.1860 (global 0.0955, 0s)
+MultVAE [base] {'beta': 0.4, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> fw=0.1929 (global 0.0944, 0s)
+MultVAE [base] {'beta': 0.6, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> fw=0.1952 (global 0.0966, 0s)
+MultVAE [base] {'beta': 0.8, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> fw=0.1993 (global 0.0931, 0s)
+MultVAE [base] {'beta': 1.0, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> fw=0.1982 (global 0.0934, 1s)
+MultVAE [base] {'beta': 1.2, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> fw=0.2015 (global 0.0946, 0s)
+MultVAE [base] {'beta': 1.6, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> fw=0.2103 (global 0.0973, 0s)
+MultVAE [base] {'beta': 2.0, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> fw=0.2134 (global 0.0982, 0s)
+MultVAE [base] {'beta': 2.0, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 256, 'lr': 0.001} -> fw=0.2277 (global 0.0896, 0s)
+MultVAE [base] {'beta': 2.4, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> fw=0.2162 (global 0.0990, 0s)
+MultVAE [new] {'beta': 2.0, 'epochs': 200, 'hidden_dim': 600, 'latent_dim': 256, 'lr': 0.001} -> fw=0.1862 (global 0.0779, 1s)
+MultVAE [new] {'beta': 2.0, 'epochs': 400, 'hidden_dim': 600, 'latent_dim': 256, 'lr': 0.001} -> fw=0.1801 (global 0.0779, 1s)
+MultVAE [new] {'beta': 2.0, 'epochs': 200, 'hidden_dim': 600, 'latent_dim': 512, 'lr': 0.001} -> fw=0.1875 (global 0.0817, 1s)
+MultVAE [new] {'beta': 2.0, 'epochs': 400, 'hidden_dim': 600, 'latent_dim': 512, 'lr': 0.001} -> fw=0.1828 (global 0.0787, 2s)
+MultVAE [curve_paper] {'beta': 2.0, 'epochs': 10, 'hidden_dim': 600, 'latent_dim': 512, 'lr': 0.001} -> fw=0.1193 (global 0.0896, 0s)
+MultVAE [curve_paper] {'beta': 2.0, 'epochs': 20, 'hidden_dim': 600, 'latent_dim': 512, 'lr': 0.001} -> fw=0.1414 (global 0.1132, 0s)
+MultVAE [curve_paper] {'beta': 2.0, 'epochs': 40, 'hidden_dim': 600, 'latent_dim': 512, 'lr': 0.001} -> fw=0.1508 (global 0.1438, 0s)
+MultVAE [curve_paper] {'beta': 2.0, 'epochs': 160, 'hidden_dim': 600, 'latent_dim': 512, 'lr': 0.001} -> fw=0.1927 (global 0.0837, 1s)
+MultVAE [curve_paper] {'beta': 2.0, 'epochs': 320, 'hidden_dim': 600, 'latent_dim': 512, 'lr': 0.001} -> fw=0.1839 (global 0.0793, 1s)
+MultVAE [curve_best_10] {'beta': 2.4, 'epochs': 10, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> fw=0.1262 (global 0.0871, 0s)
+MultVAE [curve_best_10] {'beta': 2.4, 'epochs': 20, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> fw=0.1682 (global 0.1123, 0s)
+MultVAE [curve_best_10] {'beta': 2.4, 'epochs': 40, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> fw=0.1566 (global 0.1510, 0s)
+MultVAE [curve_best_10] {'beta': 2.4, 'epochs': 160, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> fw=0.1845 (global 0.0930, 1s)
+MultVAE [curve_best_10] {'beta': 2.4, 'epochs': 320, 'hidden_dim': 600, 'latent_dim': 128, 'lr': 0.001} -> fw=0.1766 (global 0.0893, 1s)
+==> BPR-MF: {'embedding_dim': 512, 'epochs': 800, 'lr': 0.01, 'reg': 0.0001} fw=0.1955 (55 settings)
+==> LightGCN: {'embedding_dim': 256, 'epochs': 800, 'lr': 0.005, 'reg': 0.1} fw=0.2910 (106 settings)
+==> EASE^R: {'lam': 1} fw=0.2081 (10 settings)
+==> GF-CF: {'alpha': 0.3, 'rank': 2048} fw=0.2086 (30 settings)
+==> Turbo-CF: {'alpha': 0.7, 'filter': 1, 's': 0.2} fw=0.1150 (16 settings)
+==> MultVAE: {'beta': 2.0, 'epochs': 80, 'hidden_dim': 600, 'latent_dim': 256, 'lr': 0.001} fw=0.2277 (40 settings)
+SAVED: /home/aiadmin/jingjianchao/sauir_v5/logs/v14 settings: 257

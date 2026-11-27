@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "execution": {
+    "continue_on_failure": true,
+    "resume": true,
+    "run_preflight": true
+  },
+  "resources": {
+    "minimum_python": "3.12",
+    "minimum_ram_gb": 8,
+    "recommended_ram_gb": 16,
+    "minimum_free_disk_gb": 20,
+    "prefer_cuda": true
+  },
+  "data": {
+    "mode": "local",
+    "allow_network_download": false,
+    "local_dir": "data/raw/review_categories",
+    "hf_repo_id": "McAuley-Lab/Amazon-Reviews-2023",
+    "required_files": [
+      "Handmade_Products.jsonl"
+    ],
+    "max_records_per_category": 200000,
+    "max_records_all_beauty": 100000000,
+    "main_category": "Handmade_Products",
+    "max_records_main": 100000000
+  },
+  "model": {
+    "mode": "offline",
+    "allow_network_download": false,
+    "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "offline_path": "models/all-MiniLM-L6-v2"
+  },
+  "cache": {
+    "hf_home": "cache/huggingface",
+    "sentence_transformers_home": "cache/sentence_transformers"
+  },
+  "experiments": [
+    {
+      "id": "canonical_v2",
+      "enabled": false,
+      "frozen": true,
+      "suite": "frozen_evidence",
+      "reason_disabled": "Canonical V2 results already exist and passed integrity checks; enable only for a deliberate reproduction run.",
+      "script": "src/canonical_v2_pipeline.py",
+      "seed": 2026,
+      "ratios": [
+        100,
+        70,
+        50,
+        30,
+        10
+      ],
+      "text_fractions": [
+        1.0,
+        0.5,
+        0.25,
+        0.1
+      ],
+      "top_k": 10,
+      "negative_candidates": 99,
+      "bootstrap_iterations": 1000,
+      "depends_on": []
+    },
+    {
+      "id": "v14_hm_fwt_f0",
+      "suite": "q2_upgrade",
+      "priority": "REQUIRED",
+      "approved": true,
+      "enabled": true,
+      "operation": "baseline_fairness_full_ranking",
+      "script": "src/q2_suite.py",
+      "seed": 2026,
+      "ratios": [
+        100,
+        10
+      ],
+      "text_fractions": [
+        1.0,
+        0.5,
+        0.25,
+        0.1
+      ],
+      "top_k": 10,
+      "negative_candidates": 99,
+      "bootstrap_iterations": 1000,
+      "modern_baseline_configs": {
+        "BPR-MF": {
+          "embedding_dim": 512,
+          "epochs": 800,
+          "lr": 0.01,
+          "reg": 0.0001
+        },
+        "LightGCN": {
+          "embedding_dim": 256,
+          "epochs": 800,
+          "lr": 0.005,
+          "reg": 0.1
+        },
+        "EASE^R": {
+          "lam": 1
+        },
+        "GF-CF": {
+          "alpha": 0.3,
+          "rank": 2048
+        },
+        "Turbo-CF": {
+          "alpha": 0.7,
+          "filter": 1,
+          "s": 0.2
+        },
+        "MultVAE": {
+          "beta": 2.0,
+          "epochs": 80,
+          "hidden_dim": 600,
+          "latent_dim": 256,
+          "lr": 0.001
+        }
+      },
+      "depends_on": [],
+      "world_mode": "target_fold_sub",
+      "hp_version": "v14_Handmade_Products_fw_r10",
+      "random_tie_metrics": true,
+      "target_folds": 4,
+      "target_fold": 0,
+      "other_fraction": 1.0
+    },
+    {
+      "id": "v14_hm_fwt_f1",
+      "suite": "q2_upgrade",
+      "priority": "REQUIRED",
+      "approved": true,
+      "enabled": true,
+      "operation": "baseline_fairness_full_ranking",
+      "script": "src/q2_suite.py",
+      "seed": 2026,
+      "ratios": [
+        100,
+        10
+      ],
+      "text_fractions": [
+        1.0,
+        0.5,
+        0.25,
+        0.1
+      ],
+      "top_k": 10,
+      "negative_candidates": 99,
+      "bootstrap_iterations": 1000,
+      "modern_baseline_configs": {
+        "BPR-MF": {
+          "embedding_dim": 512,
+          "epochs": 800,
+          "lr": 0.01,
+          "reg": 0.0001
+        },
+        "LightGCN": {
+          "embedding_dim": 256,
+          "epochs": 800,
+          "lr": 0.005,
+          "reg": 0.1
+        },
+        "EASE^R": {
+          "lam": 1
+        },
+        "GF-CF": {
+          "alpha": 0.3,
+          "rank": 2048
+        },
+        "Turbo-CF": {
+          "alpha": 0.7,
+          "filter": 1,
+          "s": 0.2
+        },
+        "MultVAE": {
+          "beta": 2.0,
+          "epochs": 80,
+          "hidden_dim": 600,
+          "latent_dim": 256,
+          "lr": 0.001
+        }
+      },
+      "depends_on": [],
+      "world_mode": "target_fold_sub",
+      "hp_version": "v14_Handmade_Products_fw_r10",
+      "random_tie_metrics": true,
+      "target_folds": 4,
+      "target_fold": 1,
+      "other_fraction": 1.0
+    },
+    {
+      "id": "v14_hm_fwt_f2",
+      "suite": "q2_upgrade",
+      "priority": "REQUIRED",
+      "approved": true,
+      "enabled": true,
+      "operation": "baseline_fairness_full_ranking",
+      "script": "src/q2_suite.py",
+      "seed": 2026,
+      "ratios": [
+        100,
+        10
+      ],
+      "text_fractions": [
+        1.0,
+        0.5,
+        0.25,
+        0.1
+      ],
+      "top_k": 10,
+      "negative_candidates": 99,
+      "bootstrap_iterations": 1000,
+      "modern_baseline_configs": {
+        "BPR-MF": {
+          "embedding_dim": 512,
+          "epochs": 800,
+          "lr": 0.01,
+          "reg": 0.0001
+        },
+        "LightGCN": {
+          "embedding_dim": 256,
+          "epochs": 800,
+          "lr": 0.005,
+          "reg": 0.1
+        },
+        "EASE^R": {
+          "lam": 1
+        },
+        "GF-CF": {
+          "alpha": 0.3,
+          "rank": 2048
+        },
+        "Turbo-CF": {
+          "alpha": 0.7,
+          "filter": 1,
+          "s": 0.2
+        },
+        "MultVAE": {
+          "beta": 2.0,
+          "epochs": 80,
+          "hidden_dim": 600,
+          "latent_dim": 256,
+          "lr": 0.001
+        }
+      },
+      "depends_on": [],
+      "world_mode": "target_fold_sub",
+      "hp_version": "v14_Handmade_Products_fw_r10",
+      "random_tie_metrics": true,
+      "target_folds": 4,
+      "target_fold": 2,
+      "other_fraction": 1.0
+    },
+    {
+      "id": "v14_hm_fwt_f3",
+      "suite": "q2_upgrade",
+      "priority": "REQUIRED",
+      "approved": true,
+      "enabled": true,
+      "operation": "baseline_fairness_full_ranking",
+      "script": "src/q2_suite.py",
+      "seed": 2026,
+      "ratios": [
+        100,
+        10
+      ],
+      "text_fractions": [
+        1.0,
+        0.5,
+        0.25,
+        0.1
+      ],
+      "top_k": 10,
+      "negative_candidates": 99,
+      "bootstrap_iterations": 1000,
+      "modern_baseline_configs": {
+        "BPR-MF": {
+          "embedding_dim": 512,
+          "epochs": 800,
+          "lr": 0.01,
+          "reg": 0.0001
+        },
+        "LightGCN": {
+          "embedding_dim": 256,
+          "epochs": 800,
+          "lr": 0.005,
+          "reg": 0.1
+        },
+        "EASE^R": {
+          "lam": 1
+        },
+        "GF-CF": {
+          "alpha": 0.3,
+          "rank": 2048
+        },
+        "Turbo-CF": {
+          "alpha": 0.7,
+          "filter": 1,
+          "s": 0.2
+        },
+        "MultVAE": {
+          "beta": 2.0,
+          "epochs": 80,
+          "hidden_dim": 600,
+          "latent_dim": 256,
+          "lr": 0.001
+        }
+      },
+      "depends_on": [],
+      "world_mode": "target_fold_sub",
+      "hp_version": "v14_Handmade_Products_fw_r10",
+      "random_tie_metrics": true,
+      "target_folds": 4,
+      "target_fold": 3,
+      "other_fraction": 1.0
+    }
+  ]
+}

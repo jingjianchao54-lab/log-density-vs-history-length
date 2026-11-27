@@ -1,0 +1,21 @@
+{
+  "run_id": "SAUIR_unified_v2_20260713_043719",
+  "python": "3.12.13 (main, Mar  4 2026, 09:23:07) [GCC 11.4.0]",
+  "platform": "Linux-6.6.122+-x86_64-with-glibc2.35",
+  "numpy": "2.0.2",
+  "pandas": "2.2.2",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "sentence_transformers": "3.4.1",
+  "torch": "2.11.0+cu128",
+  "huggingface_hub": "0.36.2",
+  "openpyxl": "3.1.5",
+  "psutil": "5.9.5",
+  "sbert_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "run_seed": 2026,
+  "history_policy": "deterministic most-recent nested subsets",
+  "bootstrap_iterations": 1000,
+  "max_records": 200000,
+  "device": "cuda",
+  "cuda_available": true
+}

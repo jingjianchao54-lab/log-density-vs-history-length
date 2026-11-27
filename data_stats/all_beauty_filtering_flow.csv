@@ -1,0 +1,10 @@
+﻿stage,records,users,items
+source_records_read,701528,,
+valid_required_fields,701528,,
+review_length_ge_5,655556,,
+positive_rating_ge_4,460024,,
+valid_timestamp,460024,419860.0,87308.0
+positive_clean_records,460024,419860.0,87308.0
+after_first_user_min_3,23078,5070.0,11448.0
+after_item_min_2_users,15549,4373.0,3919.0
+after_second_user_min_3,12516,2328.0,3492.0

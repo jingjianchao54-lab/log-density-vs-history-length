@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, configurations, or outputs, please cite the paper and Zenodo archive."
+title: "When Does Review Text Beat Collaborative Filtering? Log Density versus History Length under Matched-Data Truncation"
+authors:
+  - family-names: Jing
+    given-names: Jianzhao
+    email: TP079489@mail.apu.edu.my
+    affiliation: "School of Computer Science, Shandong Xiehe University"
+    orcid: "https://orcid.org/0009-0006-8711-2639"
+  - family-names: Rana
+    given-names: Muhammad Ehsan
+    email: muhd_ehsanrana@apu.edu.my
+    affiliation: "School of Computing, Asia Pacific University of Technology & Innovation"
+    orcid: "https://orcid.org/0000-0001-5828-4796"
+  - family-names: Liu
+    given-names: Baohong
+    email: liubaohong@sdxiehe.edu.cn
+    affiliation: "School of Computer Science, Shandong Xiehe University"
+    orcid: "https://orcid.org/0009-0007-6796-7100"
+  - family-names: Feng
+    given-names: Zhiquan
+    email: fengzhiquan@sdxiehe.edu.cn
+    affiliation: "Shandong Province Key Laboratory of Intelligent Computing Technology for Networked Environments; School of Computer Science, Shandong Xiehe University"
+    orcid: "https://orcid.org/0000-0002-7704-4197"
+date-released: 2026-11-27
+license: MIT
+repository-code: "https://github.com/jingjianchao54-lab/log-density-vs-history-length"
+doi: "10.5281/zenodo.24594434"

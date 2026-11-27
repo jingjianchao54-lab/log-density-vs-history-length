@@ -1,0 +1,132 @@
+{
+  "world": {
+    "validation_users": 425,
+    "train_rows": 8319,
+    "global10_rows": 2932,
+    "world_rows": 7592,
+    "world_share": 0.912609688664503,
+    "world_rows_per_pool_item": 2.074883848045914,
+    "validation_rows_full": 1155,
+    "validation_rows_kept": 428
+  },
+  "reproduction": {
+    "BPR-MF": {
+      "config": {
+        "embedding_dim": 256,
+        "epochs": 80,
+        "lr": 0.01,
+        "reg": 0.0001
+      },
+      "stored": 0.05790157985470445,
+      "now": 0.05790157985470445
+    },
+    "LightGCN": {
+      "config": {
+        "embedding_dim": 64,
+        "epochs": 80,
+        "lr": 0.002,
+        "reg": 0.1
+      },
+      "stored": 0.07134656841216817,
+      "now": 0.07134656841216817
+    },
+    "EASE^R": {
+      "config": {
+        "lam": 10
+      },
+      "stored": 0.032161661463828234,
+      "now": 0.032161661463828234
+    },
+    "GF-CF": {
+      "config": {
+        "alpha": 0.05,
+        "rank": 1024
+      },
+      "stored": 0.0764824764531724,
+      "now": 0.0764824764531724
+    },
+    "Turbo-CF": {
+      "config": {
+        "alpha": 0.3,
+        "filter": 1,
+        "s": 0.4
+      },
+      "stored": 0.032161661463828234,
+      "now": 0.032161661463828234
+    },
+    "MultVAE": {
+      "config": {
+        "beta": 2.0,
+        "epochs": 80,
+        "hidden_dim": 600,
+        "latent_dim": 512,
+        "lr": 0.001
+      },
+      "stored": 0.09829923229717204,
+      "now": 0.09829923229717204
+    }
+  },
+  "selected": {
+    "BPR-MF": {
+      "config": {
+        "embedding_dim": 512,
+        "epochs": 800,
+        "lr": 0.01,
+        "reg": 0.0001
+      },
+      "fw_r10": 0.19550003156298726,
+      "tag": "edge_avg_epochs",
+      "settings_scored": 55
+    },
+    "LightGCN": {
+      "config": {
+        "embedding_dim": 256,
+        "epochs": 800,
+        "lr": 0.005,
+        "reg": 0.1
+      },
+      "fw_r10": 0.2909666998052782,
+      "tag": "edge_avg_epochs",
+      "settings_scored": 106
+    },
+    "EASE^R": {
+      "config": {
+        "lam": 1
+      },
+      "fw_r10": 0.20809779321925603,
+      "tag": "base",
+      "settings_scored": 10
+    },
+    "GF-CF": {
+      "config": {
+        "alpha": 0.3,
+        "rank": 2048
+      },
+      "fw_r10": 0.20858333821112005,
+      "tag": "base",
+      "settings_scored": 30
+    },
+    "Turbo-CF": {
+      "config": {
+        "alpha": 0.7,
+        "filter": 1,
+        "s": 0.2
+      },
+      "fw_r10": 0.11501290930898883,
+      "tag": "base",
+      "settings_scored": 16
+    },
+    "MultVAE": {
+      "config": {
+        "beta": 2.0,
+        "epochs": 80,
+        "hidden_dim": 600,
+        "latent_dim": 256,
+        "lr": 0.001
+      },
+      "fw_r10": 0.22768564975382694,
+      "tag": "base",
+      "settings_scored": 40
+    }
+  }
+}

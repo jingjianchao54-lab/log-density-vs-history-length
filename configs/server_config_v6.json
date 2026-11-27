@@ -1,0 +1,648 @@
+{
+  "schema_version": 1,
+  "execution": {
+    "continue_on_failure": true,
+    "resume": true,
+    "run_preflight": true
+  },
+  "resources": {
+    "minimum_python": "3.12",
+    "minimum_ram_gb": 8,
+    "recommended_ram_gb": 16,
+    "minimum_free_disk_gb": 20,
+    "prefer_cuda": true
+  },
+  "data": {
+    "mode": "local",
+    "allow_network_download": false,
+    "local_dir": "data/raw/review_categories",
+    "hf_repo_id": "McAuley-Lab/Amazon-Reviews-2023",
+    "required_files": [
+      "All_Beauty.jsonl",
+      "Clothing_Shoes_and_Jewelry.jsonl"
+    ],
+    "max_records_per_category": 200000,
+    "max_records_all_beauty": 100000000
+  },
+  "model": {
+    "mode": "offline",
+    "allow_network_download": false,
+    "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "offline_path": "models/all-MiniLM-L6-v2"
+  },
+  "cache": {
+    "hf_home": "cache/huggingface",
+    "sentence_transformers_home": "cache/sentence_transformers"
+  },
+  "experiments": [
+    {
+      "id": "canonical_v2",
+      "enabled": false,
+      "frozen": true,
+      "suite": "frozen_evidence",
+      "reason_disabled": "Canonical V2 results already exist and passed integrity checks; enable only for a deliberate reproduction run.",
+      "script": "src/canonical_v2_pipeline.py",
+      "seed": 2026,
+      "ratios": [
+        100,
+        70,
+        50,
+        30,
+        10
+      ],
+      "text_fractions": [
+        1.0,
+        0.5,
+        0.25,
+        0.1
+      ],
+      "top_k": 10,
+      "negative_candidates": 99,
+      "bootstrap_iterations": 1000,
+      "depends_on": []
+    },
+    {
+      "id": "q2_baseline_fairness_full_ranking",
+      "suite": "q2_upgrade",
+      "priority": "REQUIRED",
+      "approved": true,
+      "enabled": true,
+      "operation": "baseline_fairness_full_ranking",
+      "script": "src/q2_suite.py",
+      "seed": 2026,
+      "ratios": [
+        100,
+        70,
+        50,
+        30,
+        10
+      ],
+      "text_fractions": [
+        1.0,
+        0.5,
+        0.25,
+        0.1
+      ],
+      "top_k": 10,
+      "negative_candidates": 99,
+      "bootstrap_iterations": 1000,
+      "modern_baseline_configs": {
+        "BPR-MF": {
+          "embedding_dim": 64,
+          "lr": 0.002,
+          "reg": 0.0001,
+          "epochs": 80
+        },
+        "LightGCN": {
+          "embedding_dim": 64,
+          "lr": 0.002,
+          "reg": 0.1,
+          "epochs": 80
+        },
+        "EASE^R": {
+          "lam": 0.2
+        },
+        "GF-CF": {
+          "rank": 1024,
+          "alpha": 0.1
+        },
+        "Turbo-CF": {
+          "alpha": 0.7,
+          "s": 0.2,
+          "filter": 1
+        },
+        "MultVAE": {
+          "latent_dim": 128,
+          "beta": 2.0,
+          "lr": 0.001,
+          "epochs": 80,
+          "hidden_dim": 600
+        }
+      },
+      "depends_on": [],
+      "world_mode": "global_sparse",
+      "hp_version": "v6_avg_over_ratios"
+    },
+    {
+      "id": "q2_component_ablation",
+      "suite": "q2_upgrade",
+      "priority": "REQUIRED",
+      "approved": true,
+      "enabled": true,
+      "operation": "component_ablation",
+      "script": "src/q2_suite.py",
+      "seed": 2026,
+      "ratios": [
+        100,
+        70,
+        50,
+        30,
+        10
+      ],
+      "text_fractions": [
+        1.0,
+        0.5,
+        0.25,
+        0.1
+      ],
+      "top_k": 10,
+      "negative_candidates": 99,
+      "bootstrap_iterations": 1000,
+      "depends_on": [
+        "q2_baseline_fairness_full_ranking"
+      ],
+      "world_mode": "global_sparse",
+      "hp_version": "v6_avg_over_ratios"
+    },
+    {
+      "id": "q2_fusion_weight_sensitivity",
+      "suite": "q2_upgrade",
+      "priority": "REQUIRED",
+      "approved": true,
+      "enabled": true,
+      "operation": "fusion_weight_sensitivity",
+      "script": "src/q2_suite.py",
+      "seed": 2026,
+      "ratios": [
+        100,
+        70,
+        50,
+        30,
+        10
+      ],
+      "text_fractions": [
+        1.0,
+        0.5,
+        0.25,
+        0.1
+      ],
+      "top_k": 10,
+      "negative_candidates": 99,
+      "bootstrap_iterations": 1000,
+      "semantic_grid": [
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8
+      ],
+      "cf_grid": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4
+      ],
+      "depends_on": [
+        "q2_baseline_fairness_full_ranking"
+      ],
+      "world_mode": "global_sparse",
+      "hp_version": "v6_avg_over_ratios"
+    },
+    {
+      "id": "q2_heuristic_feature_sensitivity",
+      "suite": "q2_upgrade",
+      "priority": "REQUIRED",
+      "approved": true,
+      "enabled": true,
+      "operation": "heuristic_feature_sensitivity",
+      "script": "src/q2_suite.py",
+      "seed": 2026,
+      "ratios": [
+        100,
+        70,
+        50,
+        30,
+        10
+      ],
+      "text_fractions": [
+        1.0,
+        0.5,
+        0.25,
+        0.1
+      ],
+      "top_k": 10,
+      "negative_candidates": 99,
+      "bootstrap_iterations": 1000,
+      "heuristic_settings": [
+        {
+          "label": "current",
+          "coefficients": [
+            0.4,
+            0.4,
+            0.2
+          ]
+        },
+        {
+          "label": "equal",
+          "coefficients": [
+            0.3333333333,
+            0.3333333333,
+            0.3333333333
+          ]
+        },
+        {
+          "label": "rating_only",
+          "coefficients": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "label": "recency_only",
+          "coefficients": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "label": "length_only",
+          "coefficients": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "label": "rating_recency",
+          "coefficients": [
+            0.5,
+            0.5,
+            0.0
+          ]
+        },
+        {
+          "label": "rating_length",
+          "coefficients": [
+            0.5,
+            0.0,
+            0.5
+          ]
+        },
+        {
+          "label": "recency_length",
+          "coefficients": [
+            0.0,
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "depends_on": [
+        "q2_baseline_fairness_full_ranking"
+      ],
+      "world_mode": "global_sparse",
+      "hp_version": "v6_avg_over_ratios"
+    },
+    {
+      "id": "q2_multiseed_stability",
+      "suite": "q2_upgrade",
+      "priority": "REQUIRED",
+      "approved": true,
+      "enabled": true,
+      "operation": "multiseed_stability",
+      "script": "src/q2_suite.py",
+      "seed": 2026,
+      "seeds": [
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ],
+      "ratios": [
+        100,
+        30,
+        10
+      ],
+      "text_fractions": [
+        1.0,
+        0.5,
+        0.25,
+        0.1
+      ],
+      "top_k": 10,
+      "negative_candidates": 99,
+      "bootstrap_iterations": 1000,
+      "modern_baseline_configs": {
+        "BPR-MF": {
+          "embedding_dim": 64,
+          "lr": 0.002,
+          "reg": 0.0001,
+          "epochs": 80
+        },
+        "LightGCN": {
+          "embedding_dim": 64,
+          "lr": 0.002,
+          "reg": 0.1,
+          "epochs": 80
+        },
+        "EASE^R": {
+          "lam": 0.2
+        },
+        "GF-CF": {
+          "rank": 1024,
+          "alpha": 0.1
+        },
+        "Turbo-CF": {
+          "alpha": 0.7,
+          "s": 0.2,
+          "filter": 1
+        },
+        "MultVAE": {
+          "latent_dim": 128,
+          "beta": 2.0,
+          "lr": 0.001,
+          "epochs": 80,
+          "hidden_dim": 600
+        }
+      },
+      "depends_on": [
+        "q2_baseline_fairness_full_ranking"
+      ],
+      "world_mode": "global_sparse",
+      "hp_version": "v6_avg_over_ratios"
+    },
+    {
+      "id": "q2_statistical_inference",
+      "suite": "q2_upgrade",
+      "priority": "REQUIRED",
+      "approved": true,
+      "enabled": true,
+      "operation": "statistical_inference",
+      "script": "src/q2_suite.py",
+      "seed": 2026,
+      "ratios": [
+        100,
+        70,
+        50,
+        30,
+        10
+      ],
+      "text_fractions": [
+        1.0,
+        0.5,
+        0.25,
+        0.1
+      ],
+      "top_k": 10,
+      "negative_candidates": 99,
+      "bootstrap_iterations": 1000,
+      "inference_inputs": {
+        "q2_baseline_fairness_full_ranking": "baseline_fairness_per_user.csv",
+        "q2_component_ablation": "ablation_per_user.csv",
+        "q2_fusion_weight_sensitivity": "fusion_test_per_user.csv",
+        "q2_heuristic_feature_sensitivity": "heuristic_feature_per_user.csv",
+        "q2_multiseed_stability": "multiseed_per_user.csv"
+      },
+      "depends_on": [
+        "q2_baseline_fairness_full_ranking",
+        "q2_component_ablation",
+        "q2_fusion_weight_sensitivity",
+        "q2_heuristic_feature_sensitivity",
+        "q2_multiseed_stability"
+      ],
+      "world_mode": "global_sparse",
+      "hp_version": "v6_avg_over_ratios"
+    },
+    {
+      "id": "q2_sparse_history_subgroups",
+      "suite": "q2_upgrade",
+      "priority": "REQUIRED",
+      "approved": true,
+      "enabled": true,
+      "operation": "sparse_history_subgroups",
+      "script": "src/q2_suite.py",
+      "seed": 2026,
+      "ratios": [
+        100,
+        70,
+        50,
+        30,
+        10
+      ],
+      "text_fractions": [
+        1.0,
+        0.5,
+        0.25,
+        0.1
+      ],
+      "top_k": 10,
+      "negative_candidates": 99,
+      "bootstrap_iterations": 1000,
+      "depends_on": [
+        "q2_multiseed_stability"
+      ],
+      "world_mode": "global_sparse",
+      "hp_version": "v6_avg_over_ratios"
+    },
+    {
+      "id": "q2_cross_domain_validation",
+      "suite": "q2_upgrade",
+      "priority": "REQUIRED",
+      "approved": true,
+      "enabled": true,
+      "operation": "cross_domain_validation",
+      "script": "src/q2_suite.py",
+      "seed": 2026,
+      "seeds": [
+        2026,
+        2027,
+        2028
+      ],
+      "ratios": [
+        100,
+        70,
+        50,
+        30,
+        10
+      ],
+      "text_fractions": [
+        1.0,
+        0.5,
+        0.25,
+        0.1
+      ],
+      "top_k": 10,
+      "negative_candidates": 99,
+      "bootstrap_iterations": 1000,
+      "max_clothing_users": 1200,
+      "clothing_item_pool": 1547,
+      "protocols": [
+        "fixed-candidate",
+        "complete-pool ranking"
+      ],
+      "depends_on": [
+        "q2_baseline_fairness_full_ranking"
+      ],
+      "world_mode": "global_sparse",
+      "hp_version": "v6_avg_over_ratios"
+    },
+    {
+      "id": "q2_robustness_stress",
+      "suite": "q2_upgrade",
+      "priority": "REQUIRED",
+      "approved": true,
+      "enabled": true,
+      "operation": "robustness_stress",
+      "script": "src/q2_suite.py",
+      "seed": 2026,
+      "ratios": [
+        100,
+        70,
+        50,
+        30,
+        10
+      ],
+      "text_fractions": [
+        1.0,
+        0.5,
+        0.25,
+        0.1
+      ],
+      "top_k": 10,
+      "negative_candidates": 99,
+      "bootstrap_iterations": 1000,
+      "robustness_heuristic_settings": [
+        {
+          "label": "current",
+          "coefficients": [
+            0.4,
+            0.4,
+            0.2
+          ]
+        },
+        {
+          "label": "equal",
+          "coefficients": [
+            0.3333333333,
+            0.3333333333,
+            0.3333333333
+          ]
+        },
+        {
+          "label": "rating_only",
+          "coefficients": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "label": "recency_only",
+          "coefficients": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        {
+          "label": "length_only",
+          "coefficients": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "depends_on": [
+        "q2_baseline_fairness_full_ranking"
+      ],
+      "world_mode": "global_sparse",
+      "hp_version": "v6_avg_over_ratios"
+    },
+    {
+      "id": "q2_robustness_claim_gate",
+      "suite": "q2_upgrade",
+      "priority": "REQUIRED",
+      "approved": true,
+      "enabled": true,
+      "operation": "robustness_claim_gate",
+      "script": "src/q2_suite.py",
+      "seed": 2026,
+      "ratios": [
+        100,
+        70,
+        50,
+        30,
+        10
+      ],
+      "text_fractions": [
+        1.0,
+        0.5,
+        0.25,
+        0.1
+      ],
+      "top_k": 10,
+      "negative_candidates": 99,
+      "bootstrap_iterations": 1000,
+      "robust_claim_thresholds": {
+        "primary_metric": "NDCG@10",
+        "practical_effect_thresholds": {
+          "Hit@10": 0.01,
+          "MRR@10": 0.005,
+          "NDCG@10": 0.005
+        },
+        "noninferiority_margins": {
+          "Hit@10": -0.01,
+          "MRR@10": -0.005,
+          "NDCG@10": -0.005
+        },
+        "minimum_seed_count": 5,
+        "minimum_positive_seed_fraction": 0.8,
+        "maximum_seeds_below_noninferiority": 0,
+        "severe_sparsity_ratios": [
+          30,
+          10
+        ],
+        "required_stress_constraints": [
+          {
+            "stressor": "retained_history_pct",
+            "levels": [
+              30,
+              10
+            ],
+            "protocols": [
+              "fixed-candidate"
+            ]
+          },
+          {
+            "stressor": "text_fraction",
+            "levels": [
+              0.25,
+              0.1
+            ],
+            "protocols": [
+              "fixed-candidate",
+              "complete-pool ranking"
+            ]
+          }
+        ],
+        "required_cross_domain_protocols": [
+          "fixed-candidate",
+          "complete-pool ranking"
+        ],
+        "support_requires_practical_effect_with_ci_lower_at_least_zero": true
+      },
+      "required_dependencies": [
+        "q2_multiseed_stability",
+        "q2_statistical_inference",
+        "q2_sparse_history_subgroups",
+        "q2_cross_domain_validation",
+        "q2_robustness_stress"
+      ],
+      "depends_on": [
+        "q2_multiseed_stability",
+        "q2_statistical_inference",
+        "q2_sparse_history_subgroups",
+        "q2_cross_domain_validation",
+        "q2_robustness_stress"
+      ],
+      "world_mode": "global_sparse",
+      "hp_version": "v6_avg_over_ratios"
+    }
+  ]
+}

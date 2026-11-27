@@ -1,0 +1,5 @@
+{
+  "rule": "eligible_eval_users >= 1400, pool_items <= 12000, train_users <= 15000; closest train_users to 2328; All_Beauty excluded",
+  "all_beauty_reproduced": true,
+  "selected": "Handmade_Products"
+}

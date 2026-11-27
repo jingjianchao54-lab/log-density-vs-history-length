@@ -1,0 +1,102 @@
+{
+ "ab": [
+  [
+   "Fold-wise vs global truncation, five seeds (H1)",
+   [
+    -0.1709,
+    -0.1826,
+    -0.1585
+   ]
+  ],
+  [
+   "Density series $q$ = 0.1 to 1.0, five seeds (H8)",
+   [
+    -0.15963579762899963,
+    -0.17155580588858826,
+    -0.14746747267822705
+   ]
+  ],
+  [
+   "Same, BLaIR-Text-Tower as text ranker",
+   [
+    -0.15023482690671366,
+    -0.1614492558133984,
+    -0.13839463853808875
+   ]
+  ],
+  [
+   "LightGCN tuned for 10% under global truncation (H6)",
+   [
+    -0.1271,
+    -0.1528,
+    -0.1009
+   ]
+  ],
+  [
+   "LightGCN tuned within the fold-wise design (H10)",
+   [
+    -0.14035401441833076,
+    -0.16782191649299358,
+    -0.11323223473424565
+   ]
+  ],
+  [
+   "Time cut vs global truncation, five seeds (H9)",
+   [
+    -0.03272582196250566,
+    -0.04147704289717025,
+    -0.023950520311308905
+   ]
+  ]
+ ],
+ "hm": [
+  [
+   "Fold-wise vs global truncation, five seeds (H1)",
+   [
+    -0.1477,
+    -0.1605,
+    -0.1348
+   ]
+  ],
+  [
+   "Density series $q$ = 0.1 to 1.0, five seeds (H8)",
+   [
+    -0.14105617320435598,
+    -0.1536764757993086,
+    -0.12818400517255854
+   ]
+  ],
+  [
+   "Same, BLaIR-Text-Tower as text ranker",
+   [
+    -0.13721555297115848,
+    -0.1499505842261798,
+    -0.12477324446638975
+   ]
+  ],
+  [
+   "LightGCN tuned for 10% under global truncation (H6)",
+   [
+    -0.1186,
+    -0.1478,
+    -0.0889
+   ]
+  ],
+  [
+   "LightGCN tuned within the fold-wise design (H10)",
+   [
+    -0.11857086156396252,
+    -0.14779695427124678,
+    -0.0888554862286433
+   ]
+  ],
+  [
+   "Time cut vs global truncation, five seeds (H9)",
+   [
+    -0.06407639236929084,
+    -0.07403120633434987,
+    -0.05387258097246337
+   ]
+  ]
+ ]
+}

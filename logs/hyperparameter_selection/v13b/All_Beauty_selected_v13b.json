@@ -1,0 +1,344 @@
+{
+  "BPR-MF": {
+    "best_avg": {
+      "config": {
+        "embedding_dim": 64,
+        "epochs": 800,
+        "lr": 0.001,
+        "reg": 0.0001
+      },
+      "score": 0.1237783228445502,
+      "tag": "edge_avg_epochs"
+    },
+    "best_10": {
+      "config": {
+        "embedding_dim": 64,
+        "epochs": 320,
+        "lr": 0.02,
+        "reg": 0.0001
+      },
+      "score": 0.0793564133553098,
+      "tag": "curve_best_10"
+    },
+    "best_30": {
+      "config": {
+        "embedding_dim": 32,
+        "epochs": 200,
+        "lr": 0.001,
+        "reg": 0.0001
+      },
+      "score": 0.0928261221209815,
+      "tag": "new"
+    },
+    "best_50": {
+      "config": {
+        "embedding_dim": 64,
+        "epochs": 320,
+        "lr": 0.002,
+        "reg": 0.0001
+      },
+      "score": 0.1157567030302703,
+      "tag": "curve_paper"
+    },
+    "best_70": {
+      "config": {
+        "embedding_dim": 64,
+        "epochs": 800,
+        "lr": 0.001,
+        "reg": 0.0001
+      },
+      "score": 0.1671530310251248,
+      "tag": "edge_avg_epochs"
+    },
+    "best_100": {
+      "config": {
+        "embedding_dim": 64,
+        "epochs": 800,
+        "lr": 0.001,
+        "reg": 0.0001
+      },
+      "score": 0.1782890559513306,
+      "tag": "edge_avg_epochs"
+    }
+  },
+  "LightGCN": {
+    "best_avg": {
+      "config": {
+        "embedding_dim": 64,
+        "epochs": 320,
+        "lr": 0.002,
+        "reg": 0.1
+      },
+      "score": 0.1930245569389988,
+      "tag": "curve_paper"
+    },
+    "best_10": {
+      "config": {
+        "embedding_dim": 512,
+        "epochs": 320,
+        "lr": 0.005,
+        "reg": 0.1
+      },
+      "score": 0.0955975909770787,
+      "tag": "curve_best_10"
+    },
+    "best_30": {
+      "config": {
+        "embedding_dim": 64,
+        "epochs": 400,
+        "lr": 0.005,
+        "reg": 0.1
+      },
+      "score": 0.1393962651499134,
+      "tag": "new"
+    },
+    "best_50": {
+      "config": {
+        "embedding_dim": 64,
+        "epochs": 800,
+        "lr": 0.001,
+        "reg": 0.1
+      },
+      "score": 0.1761459875997787,
+      "tag": "edge_avg_epochs"
+    },
+    "best_70": {
+      "config": {
+        "embedding_dim": 64,
+        "epochs": 200,
+        "lr": 0.002,
+        "reg": 0.1
+      },
+      "score": 0.2919138332526425,
+      "tag": "new"
+    },
+    "best_100": {
+      "config": {
+        "embedding_dim": 64,
+        "epochs": 400,
+        "lr": 0.001,
+        "reg": 0.03
+      },
+      "score": 0.3002560413514991,
+      "tag": "new"
+    }
+  },
+  "EASE^R": {
+    "best_avg": {
+      "config": {
+        "lam": 0.2
+      },
+      "score": 0.1331632931534783,
+      "tag": "paper"
+    },
+    "best_10": {
+      "config": {
+        "lam": 0.2
+      },
+      "score": 0.0330003132459276,
+      "tag": "paper"
+    },
+    "best_30": {
+      "config": {
+        "lam": 10
+      },
+      "score": 0.1052350582269676,
+      "tag": "base"
+    },
+    "best_50": {
+      "config": {
+        "lam": 1
+      },
+      "score": 0.1252263240694323,
+      "tag": "base"
+    },
+    "best_70": {
+      "config": {
+        "lam": 0.2
+      },
+      "score": 0.2022964922246494,
+      "tag": "paper"
+    },
+    "best_100": {
+      "config": {
+        "lam": 0.5
+      },
+      "score": 0.2205382225520373,
+      "tag": "base"
+    }
+  },
+  "GF-CF": {
+    "best_avg": {
+      "config": {
+        "alpha": 0.1,
+        "rank": 1024
+      },
+      "score": 0.1483700921900328,
+      "tag": "paper"
+    },
+    "best_10": {
+      "config": {
+        "alpha": 0.05,
+        "rank": 2048
+      },
+      "score": 0.0772852526100846,
+      "tag": "base"
+    },
+    "best_30": {
+      "config": {
+        "alpha": 0.3,
+        "rank": 2048
+      },
+      "score": 0.1218945085867693,
+      "tag": "base"
+    },
+    "best_50": {
+      "config": {
+        "alpha": 0.5,
+        "rank": 1024
+      },
+      "score": 0.1639890242552349,
+      "tag": "base"
+    },
+    "best_70": {
+      "config": {
+        "alpha": 0.05,
+        "rank": 2048
+      },
+      "score": 0.2104678993359489,
+      "tag": "base"
+    },
+    "best_100": {
+      "config": {
+        "alpha": 0.05,
+        "rank": 2048
+      },
+      "score": 0.2059300566358422,
+      "tag": "base"
+    }
+  },
+  "Turbo-CF": {
+    "best_avg": {
+      "config": {
+        "alpha": 0.8,
+        "filter": 1,
+        "s": 0.2
+      },
+      "score": 0.0996206505781963,
+      "tag": "base"
+    },
+    "best_10": {
+      "config": {
+        "alpha": 0.7,
+        "filter": 1,
+        "s": 0.2
+      },
+      "score": 0.0293164554010294,
+      "tag": "paper"
+    },
+    "best_30": {
+      "config": {
+        "alpha": 0.7,
+        "filter": 1,
+        "s": 0.2
+      },
+      "score": 0.0543505311813178,
+      "tag": "paper"
+    },
+    "best_50": {
+      "config": {
+        "alpha": 0.7,
+        "filter": 1,
+        "s": 0.2
+      },
+      "score": 0.0906234476173909,
+      "tag": "paper"
+    },
+    "best_70": {
+      "config": {
+        "alpha": 0.8,
+        "filter": 1,
+        "s": 0.2
+      },
+      "score": 0.1509019641318535,
+      "tag": "base"
+    },
+    "best_100": {
+      "config": {
+        "alpha": 0.8,
+        "filter": 1,
+        "s": 0.2
+      },
+      "score": 0.1730137272139412,
+      "tag": "base"
+    }
+  },
+  "MultVAE": {
+    "best_avg": {
+      "config": {
+        "beta": 2.4,
+        "epochs": 80,
+        "hidden_dim": 600,
+        "latent_dim": 128,
+        "lr": 0.001
+      },
+      "score": 0.1612471980017633,
+      "tag": "base"
+    },
+    "best_10": {
+      "config": {
+        "beta": 2.0,
+        "epochs": 20,
+        "hidden_dim": 600,
+        "latent_dim": 64,
+        "lr": 0.001
+      },
+      "score": 0.1237672924373895,
+      "tag": "curve_best_10"
+    },
+    "best_30": {
+      "config": {
+        "beta": 2.0,
+        "epochs": 40,
+        "hidden_dim": 600,
+        "latent_dim": 128,
+        "lr": 0.001
+      },
+      "score": 0.1263473157376784,
+      "tag": "curve_paper"
+    },
+    "best_50": {
+      "config": {
+        "beta": 2.4,
+        "epochs": 80,
+        "hidden_dim": 600,
+        "latent_dim": 128,
+        "lr": 0.001
+      },
+      "score": 0.153067373349694,
+      "tag": "base"
+    },
+    "best_70": {
+      "config": {
+        "beta": 2.4,
+        "epochs": 80,
+        "hidden_dim": 600,
+        "latent_dim": 128,
+        "lr": 0.001
+      },
+      "score": 0.2246291560598519,
+      "tag": "base"
+    },
+    "best_100": {
+      "config": {
+        "beta": 2.0,
+        "epochs": 80,
+        "hidden_dim": 600,
+        "latent_dim": 64,
+        "lr": 0.001
+      },
+      "score": 0.2287464059150426,
+      "tag": "new"
+    }
+  }
+}
