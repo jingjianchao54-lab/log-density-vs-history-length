@@ -4,7 +4,7 @@ Official code, configuration files, pre-specified analysis plans, and hyperparam
 
 > **When Does Review Text Beat Collaborative Filtering? Log Density versus History Length under Matched-Data Truncation**  
 > Jianzhao Jing\*, Muhammad Ehsan Rana, Baohong Liu, and Zhiquan Feng\*  
-> Submitted to *Electronics* (MDPI). Correspondence: `TP079489@mail.apu.edu.my`, `fengzhiquan@sdxiehe.edu.cn`.
+> Submitted to *IEEE Access*. Correspondence: `TP079489@mail.apu.edu.my`, `fengzhiquan@sdxiehe.edu.cn`.
 
 Full per-user output CSVs across both evaluation protocols (fixed-candidate and complete-pool), all seeds (2026–2030), both product categories (*All Beauty* and *Handmade Products*, plus *Clothing, Shoes and Jewelry* transfer), and the fusion/gate outputs named in the first analysis plan are archived on **Zenodo**: [10.5281/zenodo.24594434](https://doi.org/10.5281/zenodo.24594434).
 
